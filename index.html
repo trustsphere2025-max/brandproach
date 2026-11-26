@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRANDPROACH 홈페이지 시안</title>
+<meta name="description" content="BRANDPROACH(브랜드프로치)는 한의원·동물병원·세무사 등 전문직과 지역 서비스 사업자를 위한 인스타그램·블로그 콘텐츠 마케팅 에이전시입니다. 대표 김민정.">
+<!-- 시안 단계: 검색 수집 금지. 정식 오픈(도메인 연결) 때 이 줄을 지우세요 -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://brandproach.com/#org","name":"BRANDPROACH","alternateName":"브랜드프로치","url":"https://brandproach.com/","description":"한의원·동물병원·세무사 등 전문직과 지역 서비스 사업자를 위한 인스타그램·블로그 콘텐츠 마케팅 에이전시","founder":{"@id":"https://brandproach.com/#kimminjeong"},"areaServed":"KR","sameAs":["https://www.instagram.com/brandproach/","https://blog.naver.com/healingmba"]},
+{"@type":"Person","@id":"https://brandproach.com/#kimminjeong","name":"김민정","alternateName":"Kim Minjeong","jobTitle":"BRANDPROACH 대표","worksFor":{"@id":"https://brandproach.com/#org"},"description":"상담심리학 석사, 요가 지도 18년, 1인 콘텐츠 마케팅 에이전시 BRANDPROACH 대표","sameAs":["https://www.instagram.com/brandproach/","https://blog.naver.com/healingmba"]},
+{"@type":"Book","name":"애프터 코로나, 위기를 기회로 바꾸는 법","description":"14인 공저","datePublished":"2021-06-03","publisher":{"@type":"Organization","name":"사람북닷컴"},"author":{"@id":"https://brandproach.com/#kimminjeong"}},
+{"@type":"Book","name":"인공지능 챗GPT 무한한 신세계","description":"11인 공저","datePublished":"2023-06","publisher":{"@type":"Organization","name":"미디어북"},"author":{"@id":"https://brandproach.com/#kimminjeong"}}
+]}
+</script>
+<style>
+/* VOICE  occasion: 작은 전문직 에이전시의 따뜻하고 단정한 웹사이트
+   IDEA   AI 답변 화면 — 고객의 질문에 AI가 '브랜드프로치가 만든 콘텐츠'를 근거로 답하는 장면
+   PICTURE 히어로 오른쪽: 질문 → AI 답변 카드 → 인용된 원장님 계정 카드가 겹쳐진 일러스트
+   COLOUR 따뜻한 크림 바탕, 잉크 블랙, 형광 노랑 하이라이트, 질문 연구소는 라벤더 띠
+   TYPE   Noto Sans KR 900 제목 + 400 본문, 손글씨 Caveat는 한 군데만
+   LAYOUT 노트북: 제목 왼쪽·답변 카드 오른쪽, 아래로 띠 섹션 / 폰: 제목→카드→버튼 순서로 쌓기 */
+:root{color-scheme:light dark;--bg:light-dark(#faf7f1,#16140f);--card:light-dark(#ffffff,#211e18);--ink:light-dark(#141414,#f3efe6);--mute:light-dark(#5d5a52,#b9b3a6);--line:light-dark(#e6e0d3,#38332a);--hi:light-dark(#ffe35a,#e8c935);--lav:light-dark(#eeeafa,#221f2e);--dark:#141414;--sand:light-dark(#f2ece0,#1d1a14)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:900}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:900}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+.mark{background:linear-gradient(transparent 58%,var(--hi) 58%,var(--hi) 92%,transparent 92%);padding:0 .08em}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--dark);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{background:#333}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8b6cf0;outline-offset:2px}
+.btn.alt{background:var(--hi);color:#141414}
+.btn.alt:hover{filter:brightness(.95)}
+.lead{font-size:17px;color:var(--mute);max-width:36em}
+/* nav */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font-weight:900;font-size:20px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.logo span{font-weight:400;margin-left:2px}
+.nav{display:flex;gap:22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav a{text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+.nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top .btn{min-height:40px;padding:0 16px;font-size:14px;white-space:nowrap}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{margin-bottom:18px}
+.def{margin-top:14px;font-size:14px;color:var(--mute);max-width:40em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.tags span{border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;white-space:nowrap}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta small{color:var(--mute);font-size:13px}
+.scene{position:relative;background:var(--sand);border-radius:28px;padding:clamp(18px,3vw,32px);min-height:420px;overflow:hidden}
+.scene::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--hi);opacity:.55}
+.q{position:relative;margin-left:auto;max-width:300px;background:var(--dark);color:#fff;border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:15px}
+.ans{position:relative;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 10px 0 -4px color-mix(in srgb,var(--ink) 8%,transparent)}
+.ans .who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.ans .dot{width:22px;height:22px;border-radius:50%;background:conic-gradient(#8b6cf0,#ffe35a,#8b6cf0)}
+.ans p{font-size:15px}
+.cite{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.cite span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--bg);white-space:nowrap}
+.cite span b{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--hi);color:#141414;font-size:11px;text-align:center;line-height:16px;margin-right:4px}
+.acct{position:relative;margin:14px 0 48px auto;width:min(270px,90%);background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px;transform:rotate(-2deg)}
+.acct .hd{display:flex;gap:10px;align-items:center}
+.acct .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#cfe8d8,#8fc5a6);flex:none}
+.acct .nm{font-weight:700;font-size:14px}
+.acct .bio{font-size:12px;color:var(--mute)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.grid3 i{aspect-ratio:1;border-radius:6px;background:var(--sand)}
+.grid3 i:nth-child(2){background:#ffe35a}
+.grid3 i:nth-child(4){background:#d9d2f5}
+.hand{position:absolute;left:18px;bottom:16px;font-family:Caveat,cursive;font-size:24px;transform:rotate(-4deg)}
+/* trust */
+.trust{background:var(--dark);color:#f3efe6}
+.trust .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
+.ph{width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#e7c9a9 0 22%,transparent 23%),radial-gradient(circle at 50% 100%,#e7c9a9 0 44%,transparent 45%),#3a352c;border:3px solid var(--hi)}
+.trust h3{font-size:20px;margin-bottom:6px}
+.creds{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:#cfc8b8}
+.trust q{display:block;margin-top:8px;font-size:15px}
+.trust a{color:var(--hi);font-weight:700;white-space:nowrap}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;position:relative}
+.step svg{width:44px;height:44px;margin-bottom:12px}
+.step h3 small{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-top:2px}
+.step p{font-size:15px;color:var(--mute);margin-top:8px}
+.step:not(:last-child)::after{content:"";position:absolute;right:-12px;top:44px;width:10px;height:10px;border-top:2px solid var(--ink);border-right:2px solid var(--ink);transform:rotate(45deg)}
+/* questions */
+.qlab{background:var(--lav)}
+.qhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:start}
+.qlist{display:grid;gap:10px}
+details{background:var(--card);border-radius:16px;border:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:700;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q";display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink);font-size:13px;margin-right:10px;vertical-align:1px}
+summary::after{content:"+";position:absolute;right:20px;top:14px;font-size:24px;font-weight:400}
+details[open] summary::after{content:"−"}
+details .a{padding:0 20px 20px 56px;color:var(--mute);font-size:15px}
+details .a b{color:var(--ink)}
+/* industries */
+.inds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.ind{border-radius:20px;padding:22px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.ind svg{width:100%;height:96px;border-radius:12px}
+.ind ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.tl li:last-child::before{background:var(--hi)}
+.tl b{display:inline-block;min-width:4.2em;font-variant-numeric:tabular-nums}
+.tl span{color:var(--mute);font-size:15px}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.book{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px;font-size:14px}
+.book b{display:block;font-size:15px}
+/* form */
+.apply{background:var(--dark);color:#f3efe6}
+.apply .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.apply .lead{color:#cfc8b8}
+.apply ul{padding-left:18px;color:#cfc8b8;margin:18px 0 0}
+form{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,28px);display:grid;gap:12px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;font-weight:500}
+input,select{font:16px "Noto Sans KR",sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;min-height:46px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--mute)}
+.chk input{width:20px;min-height:20px;margin-top:2px;flex:none}
+.note{font-size:13px;color:var(--mute)}
+.done{display:none;background:var(--hi);color:#141414;border-radius:12px;padding:14px;font-size:15px}
+.view{display:none}
+.view.on{display:block}
+.nav a[aria-current=page]{font-weight:700;text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:4px;text-underline-offset:6px}
+.svcs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.svc h3{font-size:17px;margin-bottom:6px}
+.svc p{font-size:14px;color:var(--mute)}
+.svc.key{background:var(--hi);border-color:var(--hi);color:#141414}
+.svc.key p{color:#3a3a3a}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px;counter-reset:f}
+.flow div{border:1px solid #4a4538;border-radius:16px;padding:16px;font-size:14px;color:#cfc8b8}
+.flow b{display:block;color:#f3efe6;font-size:16px;margin-bottom:4px}
+.pagehead{padding-bottom:0}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:900px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}.steps,.inds{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(2)::after{display:none}.qhead,.story .wrap,.apply .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.top .wrap{flex-wrap:wrap;gap:4px 16px;padding-block:8px}.nav{order:3;width:100%;margin-left:0;gap:18px}.hero{grid-template-columns:minmax(0,1fr)}.scene{min-height:0}.trust .wrap{grid-template-columns:auto minmax(0,1fr)}.trust .go{grid-column:1/-1}}
+@media(max-width:520px){.svcs{grid-template-columns:minmax(0,1fr)}.steps,.inds,.books,.row2{grid-template-columns:minmax(0,1fr)}.step::after{display:none}.top .btn{display:none}}
+@media(prefers-reduced-motion:no-preference){.ans{animation:rise .7s ease-out .2s both}@keyframes rise{from{transform:translateY(14px)}to{transform:none}}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#intro">BRANDPROACH<span>/</span></a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#intro">소개</a><a href="#services">서비스</a><a href="#questions">질문</a><a href="#apply">진단신청</a>
+  </nav>
+  <a class="btn" href="#apply">무료 계정 진단</a>
+</div></header>
+
+<main>
+<div class="view" id="v-intro">
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>전문가의 언어를<br><span class="mark">고객의 가치</span>로 바꿉니다.</h1>
+    <p class="lead">전문직과 지역 서비스 사업자의 고객 질문을 분석해, 이해되고 신뢰받고 선택받는 콘텐츠로 만듭니다.</p>
+    <p class="def">BRANDPROACH(브랜드프로치)는 한의원·동물병원·세무사 등 전문직과 지역 서비스 사업자를 위한 인스타그램·블로그 콘텐츠 마케팅 에이전시입니다. 대표 김민정.</p>
+    <div class="tags"><span>전문직 마케팅</span><span>콘텐츠 전략</span><span>인스타그램·릴스</span><span>AEO·GEO</span></div>
+    <div class="cta"><a class="btn" href="#apply">무료 AEO 계정 진단 신청</a><small>지금 운영 중인 계정 그대로, 3영업일 안에 결과를 보내드려요.</small></div>
+  </div>
+  <div class="scene" aria-label="고객 질문에 AI가 원장님 계정 콘텐츠를 근거로 답하는 예시 화면">
+    <div class="q">송파구 한의원, 추나 치료 몇 번 받아야 해요?</div>
+    <div class="ans">
+      <div class="who"><i class="dot"></i>AI 답변</div>
+      <p>치료 횟수는 증상과 체형에 따라 달라 첫 상담에서 정하는 경우가 많아요. 한 한의원은 첫 방문 때 체형 사진과 생활 습관을 함께 확인한 뒤 계획을 안내한다고 설명하고 있어요.</p>
+      <div class="cite"><span><b>1</b>@○○한의원 · 추나 안내 릴스</span><span><b>2</b>○○한의원 블로그 FAQ</span></div>
+    </div>
+    <div class="acct">
+      <div class="hd"><i class="av"></i><div><div class="nm">○○한의원 | 송파 방이</div><div class="bio">추나·통증 · 자주 묻는 질문 고정</div></div></div>
+      <div class="grid3"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="hand">인용되는 계정이 선택받는다</div>
+  </div>
+</div></section>
+
+<section class="band trust" aria-label="대표 소개"><div class="wrap">
+  <div class="ph" role="img" aria-label="대표 사진 자리"></div>
+  <div>
+    <h3>김민정 | BRANDPROACH 대표</h3>
+    <div class="creds"><span>상담심리학 석사</span><span>요가 지도 18년</span><span>요가원·1인 샵 직접 운영</span><span>공저 2권</span></div>
+    <q>원장님의 자리를 직접 겪어 본 마케터입니다.</q>
+  </div>
+  <a class="go" href="#apply">무료 진단 신청 →</a>
+</div></section>
+
+<section class="band story" style="background:var(--sand)"><div class="wrap">
+  <div>
+    <h2>마음에서 몸으로,<br>다시 기술로.</h2>
+    <p class="lead" style="margin-top:14px">1997년 상담심리학으로 사람의 마음을 공부했고, 18년 동안 요가로 몸과 숨을 가르쳤습니다. 코로나로 요가원을 닫은 뒤 두 권의 책을 함께 썼고, 지금은 AI와 진심의 언어로 1인 사업가의 가치를 세상과 연결합니다.</p>
+    <div class="books">
+      <div class="book"><b>애프터 코로나, 위기를 기회로 바꾸는 법</b>사람북닷컴 · 2021 · 14인 공저</div>
+      <div class="book"><b>인공지능 챗GPT 무한한 신세계</b>미디어북 · 2023 · 11인 공저</div>
+    </div>
+  </div>
+  <ol class="tl">
+    <li><b>1997</b> 상담심리학 석사 <span>— 해결보다 이해가 먼저라는 것을 배운 시간</span></li>
+    <li><b>2003</b> 요가 지도 시작 <span>— 2021년까지 18년</span></li>
+    <li><b>2015</b> 한국 걷기 그랜드슬램 <span>— 50km~100km 완주</span></li>
+    <li><b>2016</b> 요가원 운영 <span>— 원장님이 매달 마주하는 숫자를 직접 계산</span></li>
+    <li><b>2017</b> 유튜브 요가 채널 <span>— 카메라 앞에서 말하는 법을 익힌 시간</span></li>
+    <li><b>2021</b> 요가원 폐업, 첫 공저 <span>— 무너진 자리에서 다시 일어서기</span></li>
+    <li><b>2023</b> 두 번째 공저 <span>— 생성형 AI를 가장 먼저 배운 사람으로</span></li>
+    <li><b>2026</b> BRANDPROACH <span>— 사람을 읽는 일과 기술을 다루는 일이 한자리에</span></li>
+  </ol>
+</div></section>
+</div>
+
+<div class="view" id="v-services">
+<section class="band pagehead"><div class="wrap">
+  <h1>서비스</h1>
+  <p class="lead" style="margin-top:12px">BRANDPROACH가 함께하는 일입니다. 대행에 그치지 않고 대표님이 직접 말할 수 있게 돕는 것이 원칙입니다.</p>
+  <div class="svcs">
+    <article class="svc key"><h3>계정 진단·전략</h3><p>지금 계정의 방향과 기회를 진단합니다. 무료 AEO 진단으로 시작할 수 있어요.</p></article>
+    <article class="svc"><h3>콘텐츠 기획·제작</h3><p>고객이 이해하고 공감하는 콘텐츠로 기획합니다. 원장님이 직접 말할 수 있는 대본과 12편 단위 릴스.</p></article>
+    <article class="svc"><h3>멀티채널 운영</h3><p>인스타그램, 릴스, 스레드, 블로그를 하나의 흐름으로 연결합니다.</p></article>
+    <article class="svc"><h3>AEO·GEO 콘텐츠 구조화</h3><p>검색과 AI 답변에서도 발견되고 인용되는 콘텐츠 자산을 만듭니다.</p></article>
+    <article class="svc"><h3>컨설팅·교육</h3><p>대표님과 팀이 직접 운영할 수 있도록 돕습니다.</p></article>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>질문에서 시작해 <span class="mark">문의</span>로 끝나는 4단계</h2>
+  <div class="steps">
+    <article class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="19" cy="19" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M28 28l9 9" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="19" cy="19" r="5" fill="#ffe35a"/></svg><h3>데이터<small>고객 질문 분석</small></h3><p>검색어, 리뷰, 상담 기록에서 고객이 실제로 묻는 질문을 모읍니다.</p></article>
+    <article class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="7" y="5" width="30" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 15h18M13 22h18M13 29h11" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="26" y="26" width="10" height="10" rx="2" fill="#ffe35a"/></svg><h3>콘텐츠<small>전문성의 번역</small></h3><p>원장님의 전문 지식을 질문형 릴스·블로그·FAQ로 바꿉니다.</p></article>
+    <article class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="15" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="29" cy="16" r="6" fill="#ffe35a" stroke="currentColor" stroke-width="3"/><path d="M5 36c1-7 5-10 10-10s9 3 10 10M19 36c1-7 5-10 10-10s9 3 10 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>신뢰<small>이해와 공감</small></h3><p>경험·근거·작성자를 밝혀 사람과 AI 모두가 믿는 글로 다듬습니다.</p></article>
+    <article class="step"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 38h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="9" y="24" width="7" height="12" fill="none" stroke="currentColor" stroke-width="3"/><rect x="19" y="16" width="7" height="20" fill="none" stroke="currentColor" stroke-width="3"/><rect x="29" y="7" width="7" height="29" fill="#ffe35a" stroke="currentColor" stroke-width="3"/></svg><h3>결과<small>문의와 매출로 연결</small></h3><p>신청·예약으로 이어지는 동선을 만들고 매주 숫자로 확인합니다.</p></article>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>업종별 전략</h2>
+  <p class="lead" style="margin-top:10px">업종마다 고객의 질문과 선택 기준이 다릅니다. 업종의 특성과 광고 규정을 먼저 이해하고 콘텐츠를 설계합니다.</p>
+  <div class="inds">
+    <article class="ind"><svg viewBox="0 0 200 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="96" fill="#f2e3cf"/><ellipse cx="100" cy="74" rx="70" ry="10" fill="#e2cdb0"/><path d="M62 70c4-26 72-26 76 0z" fill="#c08a55"/><path d="M70 66c6-16 54-16 60 0z" fill="#d9a774"/><circle cx="148" cy="34" r="14" fill="#ffe35a"/><path d="M40 30l18 26M46 24l16 28" stroke="#5d5a52" stroke-width="2.5" stroke-linecap="round"/></svg><h3>한의원</h3><ul><li>치료 횟수·비용 Q&amp;A 릴스</li><li>원장 소개와 진료 철학</li><li>의료광고 규정 점검</li></ul></article>
+    <article class="ind"><svg viewBox="0 0 200 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="96" fill="#dfeee6"/><ellipse cx="100" cy="82" rx="60" ry="8" fill="#c3dccf"/><path d="M70 80c0-26 14-40 30-40s30 14 30 40z" fill="#c98b4e"/><path d="M76 46l-10-20 18 10zM124 46l10-20-18 10z" fill="#a56a33"/><circle cx="90" cy="58" r="4" fill="#141414"/><circle cx="110" cy="58" r="4" fill="#141414"/><ellipse cx="100" cy="68" rx="6" ry="4" fill="#141414"/><path d="M150 26h14M157 19v14" stroke="#e6261f" stroke-width="5" stroke-linecap="round"/></svg><h3>동물병원</h3><ul><li>보호자 불안을 덜어주는 안내</li><li>진료 과정·입원 환경 공개</li><li>중성화·검진 비용 FAQ</li></ul></article>
+    <article class="ind"><svg viewBox="0 0 200 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="96" fill="#e6e3dc"/><rect x="66" y="16" width="68" height="70" rx="8" fill="#2f2f2f"/><rect x="74" y="24" width="52" height="16" rx="3" fill="#cfe8d8"/><g fill="#f3efe6"><rect x="74" y="46" width="14" height="10" rx="2"/><rect x="93" y="46" width="14" height="10" rx="2"/><rect x="74" y="62" width="14" height="10" rx="2"/><rect x="93" y="62" width="14" height="10" rx="2"/></g><rect x="112" y="46" width="14" height="26" rx="2" fill="#ffe35a"/></svg><h3>세무·회계</h3><ul><li>업종별 절세 포인트 시리즈</li><li>신고 일정 알림 콘텐츠</li><li>기장료 기준 투명하게 안내</li></ul></article>
+    <article class="ind"><svg viewBox="0 0 200 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="96" fill="#eeeafa"/><rect x="40" y="74" width="120" height="8" rx="4" fill="#8b6cf0"/><circle cx="100" cy="28" r="8" fill="#141414"/><path d="M100 36v22M100 44l-26-10M100 44l26-10M100 58l-16 16M100 58l16 16" stroke="#141414" stroke-width="5" stroke-linecap="round"/><circle cx="160" cy="24" r="10" fill="#ffe35a"/></svg><h3>요가·필라테스</h3><ul><li>체험 수업으로 이어지는 릴스</li><li>강사 소개·수업 분위기</li><li>18년 지도 경험을 살린 기획</li></ul></article>
+  </div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap cta"><a class="btn" href="#apply">무료 AEO 계정 진단 신청</a><small>우리 계정에 빠진 질문부터 확인해 보세요.</small></div></section>
+</div>
+
+<div class="view" id="v-questions">
+<section class="band qlab"><div class="wrap qhead">
+  <div>
+    <h1>고객 질문 연구소</h1>
+    <p class="lead" style="margin-top:12px">고객은 실제로 무엇을 궁금해할까요? 업종별로 자주 나오는 질문과 답을 정리한 BRANDPROACH의 질문 데이터입니다.</p>
+  </div>
+  <div class="qlist">
+    <details open><summary>전문직 인스타 계정, 처음엔 무엇부터 해야 하나요?</summary><div class="a"><b>게시물보다 프로필·하이라이트·고정 게시물 3가지를 먼저 세팅하세요.</b> 처음 방문한 고객은 10초 안에 '믿을 만한 곳인가'를 판단합니다. 이름 칸에 업종과 지역, 하이라이트에 진료 안내와 자주 묻는 질문, 고정 게시물에 원장 소개를 두면 이후 올리는 게시물의 효과가 커집니다.</div></details>
+    <details><summary>한의원은 어떤 내용을 올려야 환자의 선택에 도움이 될까?</summary><div class="a"><b>환자가 방문 전에 묻는 질문에 답하는 콘텐츠가 가장 효과적입니다.</b> 치료 횟수, 비용 안내, 첫 방문 절차처럼 실제 상담에서 반복되는 질문을 릴스와 블로그로 정리하세요. 치료 효과를 보장하는 표현이나 환자 후기 활용은 의료광고 규정상 피해야 합니다.</div></details>
+    <details><summary>동물병원 인스타에는 어떤 콘텐츠를 올려야 할까요?</summary><div class="a"><b>보호자의 불안을 덜어 주는 과정 공개가 핵심입니다.</b> 진료 과정, 입원 환경, 수술 후 관리 안내처럼 보호자가 방문 전에 궁금해하는 장면을 보여 주세요. 중성화·검진 비용처럼 자주 묻는 질문은 FAQ 게시물로 고정해 두면 상담 부담이 줄어듭니다.</div></details>
+    <details><summary>세무사를 선택할 때 사장님들은 무엇을 비교할까요?</summary><div class="a"><b>기장료, 내 업종에 대한 이해, 연락이 잘 되는지를 봅니다.</b> 업종별 절세 포인트와 신고 일정 안내처럼 사장님의 질문에 먼저 답하는 콘텐츠가 상담 문의로 이어지기 쉽습니다.</div></details>
+  </div>
+</div></section>
+<section class="band qlab" style="padding-top:0"><div class="wrap cta"><a class="btn" href="#apply">우리 업종 질문으로 진단받기</a></div></section>
+</div>
+
+<div class="view" id="v-apply">
+<section class="band apply"><div class="wrap">
+  <div>
+    <h1>우리 계정에도 어떤<br><span style="background:var(--hi);color:#141414;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone">질문이 빠져 있을까요?</span></h1>
+    <p class="lead" style="margin-top:14px">지금 운영 중인 인스타그램·블로그를 바탕으로 브랜드의 강점과 개선 포인트를 진단해 드립니다.</p>
+    <ul><li>AI 검색(챗GPT·네이버 AI 브리핑)에서 보이는 모습</li><li>고객이 궁금해하는데 계정에 빠진 질문</li><li>바로 고칠 수 있는 3가지</li></ul>
+    <div class="flow"><div><b>1. 신청</b>계정 주소와 고민을 남겨 주세요.</div><div><b>2. 진단</b>프로필·콘텐츠·AI 검색 노출을 점검합니다.</div><div><b>3. 결과 전달</b>리포트와 함께 20분 상담으로 설명드려요.</div></div>
+  </div>
+  <form id="diag" novalidate>
+    <div class="row2">
+      <label for="f-name">이름<input id="f-name" name="name" required autocomplete="name"></label>
+      <label for="f-biz">상호<input id="f-biz" name="business" required></label>
+    </div>
+    <div class="row2">
+      <label for="f-ind">업종<select id="f-ind" name="industry" required><option value="">선택</option><option>한의원</option><option>동물병원</option><option>세무·회계</option><option>요가·필라테스</option><option>기타</option></select></label>
+      <label for="f-ig">인스타그램 계정<input id="f-ig" name="instagram" placeholder="@계정"></label>
+    </div>
+    <label for="f-con">가장 큰 고민<select id="f-con" name="concern"><option value="">선택</option><option>무엇을 올려야 할지 모름</option><option>올려도 반응이 없음</option><option>문의·예약으로 안 이어짐</option><option>시간이 없음</option></select></label>
+    <label for="f-ct">연락처<input id="f-ct" name="contact" required placeholder="휴대폰 또는 이메일"></label>
+    <label class="chk" for="f-ok"><input type="checkbox" id="f-ok" name="consent" required><span>[필수] 개인정보 수집·이용에 동의합니다. 수집 항목: 이름, 상호, 연락처, 계정 · 목적: 진단 결과 전달 · 보유: 1년</span></label>
+    <button class="btn alt" type="submit">무료 AEO 계정 진단 신청</button>
+    <p class="note" id="msg">시안 미리보기입니다. 실제 접수는 정식 오픈 때 연결됩니다.</p>
+    <div class="done" id="done" role="status">입력이 확인됐어요. 시안 단계라 실제로 전송되지는 않았습니다.</div>
+  </form>
+</div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <span><b>BRANDPROACH</b> 브랜드프로치 · 대표 김민정 · 서울 · 온라인 미팅 가능</span>
+  <span>trustsphere2025@gmail.com · <a href="https://www.instagram.com/brandproach/">Instagram</a> · <a href="https://blog.naver.com/healingmba">Blog</a></span>
+  <span>© 2026 BRANDPROACH</span>
+</div></footer>
+
+<script>
+{
+  const views=['intro','services','questions','apply'];
+  const show=()=>{
+    const h=(location.hash||'#intro').slice(1);
+    const v=views.includes(h)?h:'intro';
+    views.forEach(n=>document.getElementById('v-'+n).classList.toggle('on',n===v));
+    document.querySelectorAll('.nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    window.scrollTo(0,0);
+  };
+  window.addEventListener('hashchange',show);
+  show();
+}
+{
+  const f=document.getElementById('diag');
+  const done=document.getElementById('done');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const bad=[...f.querySelectorAll('[required]')].find(el=>el.type==='checkbox'?!el.checked:!el.value.trim());
+    if(bad){bad.focus();document.getElementById('msg').textContent='필수 항목을 모두 입력하고 동의에 체크해 주세요.';return;}
+    done.style.display='block';
+    document.getElementById('msg').textContent='시안 미리보기입니다. 실제 접수는 정식 오픈 때 연결됩니다.';
+  });
+}
+</script>
+</body>
+</html>
