@@ -179,7 +179,7 @@ body.menu-open .drawer{display:block}
 
 /* ── 히어로 ───────────────────────────────── */
 .hero{padding-top:calc(76px + clamp(40px,6vw,84px));padding-bottom:clamp(48px,6vw,88px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,4.4vw,64px);align-items:center}
 .eyebrow{font-size:12px;letter-spacing:.2em;color:var(--bronze);font-weight:500;margin-bottom:26px;display:flex;align-items:center;gap:10px}
 .eyebrow::before{content:"";width:26px;height:1px;background:var(--bronze)}
 .hero h1{font-size:clamp(2.35rem,4.7vw,4rem);line-height:1.28;letter-spacing:-0.045em}
@@ -193,7 +193,7 @@ body.menu-open .drawer{display:block}
 .hero-meta dd{font-size:14px;color:var(--ink);letter-spacing:-0.01em}
 .hero-meta div+div{padding-left:34px;border-left:1px solid var(--line)}
 .hero-figure{position:relative}
-.hero-figure img{width:100%;aspect-ratio:4/3.35;object-fit:cover;object-position:52% 55%}
+.hero-figure img{width:100%;aspect-ratio:4/3.6;object-fit:cover;object-position:52% 56%}
 .hero-figure figcaption{margin-top:14px;display:flex;gap:10px;align-items:baseline;font-size:12.5px;color:var(--mute);letter-spacing:0}
 .hero-figure figcaption::before{content:"";width:18px;height:1px;background:var(--line-2);transform:translateY(-4px);flex:none}
 
@@ -225,12 +225,17 @@ body.menu-open .drawer{display:block}
 .doctor{background:var(--dark);color:var(--on-dark);padding-block:clamp(72px,9vw,132px)}
 .doctor .wrap{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,80px);align-items:start}
 .portrait{
-  position:relative;background:#2a2723;border:1px solid #3a3530;
-  aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;
+  position:relative;background:#232120;border:1px solid #35302b;
+  aspect-ratio:4/5.2;display:grid;place-items:center;
 }
-.portrait svg{width:74%;max-width:280px;height:auto;fill:none;stroke:#a08363;stroke-width:1.05;opacity:.5}
-.portrait figcaption{position:absolute;left:16px;bottom:14px;font-size:11.5px;letter-spacing:.02em;color:#8b8377}
-.portrait .no{position:absolute;top:16px;right:18px;font-family:var(--serif);font-size:11px;letter-spacing:.2em;color:#8b8377}
+.portrait .mount{
+  width:calc(100% - 56px);height:calc(100% - 88px);
+  border:1px solid #3d3831;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:12px;
+}
+.portrait .mono{font-family:var(--serif);font-size:42px;line-height:1;color:#5d5347;letter-spacing:.06em}
+.portrait .mount-note{font-size:9.5px;letter-spacing:.34em;color:#6d6255;text-transform:uppercase}
+.portrait figcaption{position:absolute;left:0;bottom:20px;width:100%;text-align:center;font-size:11.5px;letter-spacing:.02em;color:#7f766a}
 .doctor .label{color:#b9946f}
 .doctor .label::after{background:#4a433a}
 .doctor h2{font-size:clamp(27px,3.2vw,38px);margin-top:16px;color:var(--on-dark)}
@@ -250,8 +255,9 @@ body.menu-open .drawer{display:block}
 .faq-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(24px,5vw,80px);align-items:start}
 .faq-side h2{font-size:clamp(27px,3.2vw,38px);margin-top:16px}
 .faq-side p{margin-top:20px;font-size:14.5px;color:var(--ink-2);line-height:1.9;max-width:22em}
-.faq-side .tel{display:inline-flex;align-items:baseline;gap:8px;margin-top:22px;font-family:var(--serif);font-size:19px;letter-spacing:.01em;border-bottom:1px solid var(--line-2);padding-bottom:4px}
-.faq-side .tel small{font-family:var(--sans);font-size:12px;color:var(--mute);letter-spacing:.02em}
+.faq-side .tel{display:block;margin-top:26px;font-family:var(--serif);font-size:21px;letter-spacing:.01em;white-space:nowrap}
+.faq-side .tel span{border-bottom:1px solid var(--line-2);padding-bottom:3px}
+.faq-side .tel small{display:block;font-family:var(--sans);font-size:12px;color:var(--mute);letter-spacing:.01em;margin-top:9px;white-space:normal;line-height:1.6}
 .acc{border-top:1px solid var(--line-2)}
 .acc details{border-bottom:1px solid var(--line-2)}
 .acc summary{
@@ -298,8 +304,8 @@ body.menu-open .drawer{display:block}
 .naver-hub a:hover{color:#c9a578;padding-left:6px}
 .naver-hub .k{display:flex;align-items:center;gap:10px}
 .naver-hub .badge{
-  font-size:10px;letter-spacing:.06em;font-weight:500;color:#0e1113;background:#03c75a;
-  padding:2px 6px;border-radius:2px;flex:none;
+  font-size:9px;letter-spacing:0;font-weight:700;color:#0e1113;background:#0bbb56;opacity:.92;
+  width:16px;height:16px;display:grid;place-items:center;border-radius:2px;flex:none;
 }
 .naver-hub .arrow{color:#8b8377;font-size:15px;transition:transform .2s ease}
 .naver-hub a:hover .arrow{transform:translateX(3px);color:#c9a578}
@@ -314,7 +320,7 @@ body.menu-open .drawer{display:block}
 .foot .links a b{font-weight:500}
 .foot-badge{
   grid-column:1/-1;margin-top:12px;padding-top:20px;border-top:1px solid #262320;
-  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:11.5px;color:#6f695f;letter-spacing:.01em;
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:11.5px;color:#918a7e;letter-spacing:.01em;
 }
 .foot-badge strong{font-family:var(--sans);font-weight:500;letter-spacing:.16em;font-size:10.5px;color:#a8a196}
 .foot-badge em{font-style:normal;color:#8b8377}
@@ -558,12 +564,10 @@ window.CLINIC = {
   <section class="doctor" id="doctor">
     <div class="wrap">
       <figure class="portrait reveal">
-        <span class="no">01</span>
-        <svg viewBox="0 0 300 340" aria-hidden="true">
-          <circle cx="150" cy="126" r="54"/>
-          <path d="M36 340c0-62 51-112 114-112s114 50 114 112"/>
-          <path d="M150 72c-20 0-32 14-32 30 0 8 4 14 8 18" stroke-linecap="round"/>
-        </svg>
+        <div class="mount">
+          <span class="mono">온</span>
+          <span class="mount-note">Doctor portrait</span>
+        </div>
         <figcaption>원장 사진 — 납품 시 실제 사진으로 교체</figcaption>
       </figure>
 
@@ -598,7 +602,7 @@ window.CLINIC = {
         <p class="label">FAQ</p>
         <h2>자주 묻는 질문</h2>
         <p>처음 오시는 분들이 가장 많이 여쭤보는 네 가지입니다. 여기에 없는 내용은 전화나 톡톡으로 편하게 문의해 주세요.</p>
-        <a class="tel" href="tel:02-0000-0000" data-tel><span data-cfg="phone">02-0000-0000</span> <small>진료 중에는 통화가 어려울 수 있습니다</small></a>
+        <a class="tel" href="tel:02-0000-0000" data-tel><span data-cfg="phone">02-0000-0000</span><small>진료 중에는 통화가 어려울 수 있습니다</small></a>
       </div>
 
       <div class="acc reveal">
