@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     BRANDPROACH 표준형 홈페이지 샘플 · 동물병원
+     가상 상호 "늘봄 동물병원" 으로 제작된 판매용 샘플입니다.
+     ============================================================ -->
+
+<title>늘봄 동물병원 · 아이가 말하지 못하는 것을 함께 살핍니다</title>
+<meta name="description" content="서울 마포 늘봄 동물병원. 예방접종과 내과, 종합 건강검진, 치과·외과, 고양이 친화 진료를 보호자와 함께 안내합니다. 네이버 예약과 톡톡 상담을 이용하실 수 있습니다.">
+
+<!-- [네이버 서치어드바이저] 납품 시 인증코드를 아래 content 값에 넣으세요. -->
+<meta name="naver-site-verification" content="여기에_네이버_서치어드바이저_인증코드_입력">
+
+<!-- [샘플 단계] 검색 수집 차단. 납품(도메인 연결) 후에는 이 줄을 반드시 삭제하세요. -->
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="canonical" href="https://brandproach.vercel.app/samples/vet/">
+
+<!-- 카카오톡·네이버 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="늘봄 동물병원">
+<meta property="og:title" content="늘봄 동물병원 · 아이가 말하지 못하는 것을 함께 살핍니다">
+<meta property="og:description" content="예방접종·내과, 종합 건강검진, 치과·외과, 고양이 친화 진료. 서울 마포 늘봄 동물병원.">
+<meta property="og:image" content="https://brandproach.vercel.app/samples/vet/vet-clinic.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta property="og:url" content="https://brandproach.vercel.app/samples/vet/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232e5c4d'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='%23faf9f6' font-family='sans-serif'%3E%EB%8A%98%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VeterinaryCare",
+  "name": "늘봄 동물병원",
+  "alternateName": "늘봄동물병원",
+  "url": "https://brandproach.vercel.app/samples/vet/",
+  "image": "https://brandproach.vercel.app/samples/vet/vet-clinic.jpg",
+  "description": "예방접종·내과, 종합 건강검진, 치과·외과, 고양이 친화 진료를 보는 서울 마포의 동물병원입니다.",
+  "telephone": "+82-2-0000-0000",
+  "priceRange": "₩₩",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "월드컵로 88, 늘봄빌딩 1층",
+    "addressLocality": "마포구",
+    "addressRegion": "서울특별시",
+    "postalCode": "03925",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+  ],
+  "availableService": [
+    { "@type": "MedicalTherapy", "name": "예방접종" },
+    { "@type": "MedicalTherapy", "name": "건강검진" },
+    { "@type": "MedicalTherapy", "name": "치과 스케일링" },
+    { "@type": "MedicalTherapy", "name": "중성화 수술" }
+  ],
+  "sameAs": [
+    "https://map.naver.com/p/entry/place/00000000",
+    "https://blog.naver.com/neulbom-vet",
+    "https://www.instagram.com/neulbom_vet"
+  ]
+}
+</script>
+
+<style>
+/* ---------------------------------------------------------
+   TYPE   Pretendard (제목·본문)
+   COLOUR 오프화이트 · 딥 차콜 · 포레스트 세이지
+   --------------------------------------------------------- */
+:root{
+  --bg:#faf9f6;
+  --bg-2:#f2f4f0;
+  --bg-3:#e9ede7;
+  --ink:#1e242b;
+  --ink-2:#4b545e;
+  --mute:#7d8590;
+  --line:#e4e3db;
+  --line-2:#d3d6cd;
+  --green:#2e5c4d;
+  --green-2:#3f7361;
+  --green-soft:#e6efe9;
+  --dark:#1e242b;
+  --dark-2:#171b21;
+  --on-dark:#f4f4ef;
+  --on-dark-mute:#9aa2ac;
+  --font:"Pretendard Variable", Pretendard, "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --pad:max(20px, 5vw);
+  --maxw:1160px;
+  --r:14px;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:400 16px/1.75 var(--font);
+  letter-spacing:-0.012em;word-break:keep-all;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd{margin:0}
+h1,h2,h3{font-weight:600;line-height:1.32;letter-spacing:-0.04em;text-wrap:balance}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:100}
+.skip:focus{left:12px;top:12px}
+
+.label{font:500 11.5px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.label::after{content:"";width:26px;height:1px;background:var(--line-2)}
+.sec{padding-block:clamp(64px,8.5vw,120px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(18px,4vw,64px);align-items:end;margin-bottom:clamp(30px,4vw,52px)}
+.sec-head h2{font-size:clamp(26px,3.3vw,38px);margin-top:14px}
+.sec-head .note{font-size:15px;color:var(--ink-2);line-height:1.85;max-width:32em;justify-self:end}
+.sec-head .note b{font-weight:600;color:var(--ink)}
+
+/* 버튼 */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:52px;padding:0 24px;border-radius:8px;border:1px solid transparent;
+  font-size:15px;font-weight:500;white-space:nowrap;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.btn svg{width:15px;height:15px;flex:none;opacity:.8}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--ink)}
+.btn-line{border-color:var(--line-2);color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--ink)}
+
+/* 헤더 */
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(250,249,246,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .25s ease}
+.top.is-scrolled{border-bottom-color:var(--line)}
+.top-in{display:flex;align-items:center;gap:26px;height:76px}
+.brand{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}
+.brand b{font-weight:600;font-size:19px;letter-spacing:-0.045em}
+.brand span{font-size:9.5px;letter-spacing:.2em;color:var(--mute);margin-top:4px}
+.nav{display:flex;gap:32px;margin-left:auto}
+.nav a{font-size:14.5px;color:var(--ink-2);padding:6px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px;border-radius:8px}
+.menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;cursor:pointer}
+.menu-btn span{display:block;width:20px;height:1.5px;background:var(--ink);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:20px;height:1.5px;background:var(--ink)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.drawer{display:none;border-top:1px solid var(--line);background:var(--bg);padding:6px var(--pad) 18px}
+.drawer a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.drawer a:last-child{border-bottom:0}
+body.menu-open .drawer{display:block}
+
+/* 히어로 */
+.hero{background:var(--bg-2);padding-top:calc(76px + clamp(36px,5vw,72px));padding-bottom:clamp(44px,5.5vw,80px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(28px,5vw,68px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--green);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin-bottom:24px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--green);flex:none}
+.hero h1{font-size:clamp(1.9rem,3.9vw,3.25rem);line-height:1.36;letter-spacing:-0.045em}
+.hero .lead{margin-top:24px;font-size:16px;line-height:1.9;color:var(--ink-2);max-width:30em}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.hero-meta{display:grid;grid-template-columns:repeat(3,auto);gap:0 30px;margin-top:42px;padding-top:20px;border-top:1px solid var(--line-2);justify-content:start}
+.hero-meta dt{font-size:11px;letter-spacing:.06em;color:var(--mute);margin-bottom:4px}
+.hero-meta dd{font-size:13.5px;color:var(--ink)}
+.hero-meta div+div{padding-left:30px;border-left:1px solid var(--line-2)}
+.hero-figure{position:relative;margin:0}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:18px}
+.hero-figure .tag{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:10px;padding:10px 14px;font-size:12.5px;line-height:1.5;color:var(--ink);box-shadow:0 10px 24px -18px rgba(0,0,0,.5)}
+.hero-figure .tag b{font-weight:600;color:var(--green);display:block;font-size:11px;letter-spacing:.04em;margin-bottom:2px}
+
+/* 진료 */
+.treat-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;transition:border-color .2s ease,transform .2s ease}
+.card:hover{border-color:var(--line-2)}
+.card .num{font-size:12px;font-weight:600;color:var(--green);letter-spacing:.08em;margin-bottom:16px}
+.card h3{font-size:clamp(19px,2vw,22px)}
+.card p{margin-top:12px;font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.card .tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px}
+.card .tags li{font-size:12px;color:var(--green);background:var(--green-soft);border-radius:999px;padding:4px 10px;letter-spacing:0}
+
+/* 준비 안내 */
+.prep{background:var(--green);color:#eef3ef;padding-block:clamp(38px,4.5vw,58px)}
+.prep .wrap{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px);align-items:start}
+.prep h3{font-size:16px;font-weight:500;letter-spacing:-0.02em;line-height:1.6}
+.prep h3 span{display:block;font-size:11.5px;letter-spacing:.14em;color:#a9c3b6;margin-bottom:8px;font-weight:500}
+.prep ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.prep li{padding-left:18px;position:relative;font-size:13.5px;line-height:1.8;color:#dbe7e0}
+.prep li+li{border-left:1px solid rgba(255,255,255,.16);margin-left:18px}
+.prep li b{display:block;color:#fff;font-weight:500;font-size:14px;margin-bottom:2px}
+.prep li::before{content:"";position:absolute;left:0;top:.85em;width:7px;height:1px;background:#9dbfae}
+
+/* 고양이 친화 */
+.cat{background:var(--bg-2)}
+.cat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:center}
+.cat figure{margin:0}
+.cat img{border-radius:var(--r);width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.cat figcaption{margin-top:12px;font-size:12px;color:var(--mute)}
+.cat h2{font-size:clamp(25px,3vw,34px);margin-top:14px}
+.cat p{margin-top:18px;font-size:15px;line-height:1.9;color:var(--ink-2)}
+.cat ul{margin-top:24px;border-top:1px solid var(--line-2)}
+.cat li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line-2);font-size:14px;color:var(--ink-2)}
+.cat li b{font-weight:600;color:var(--ink);min-width:96px;flex:none}
+
+/* 의료진 */
+.doctor .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(26px,5vw,72px);align-items:start}
+.portrait{position:relative;background:var(--green-soft);border-radius:var(--r);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;margin:0;border:1px solid #dbe5dc}
+.portrait svg{width:72%;max-width:270px;height:auto;fill:none;stroke:#8fae9f;stroke-width:1.1}
+.portrait figcaption{position:absolute;left:16px;bottom:14px;font-size:11.5px;color:#7d9488}
+.portrait .no{position:absolute;top:16px;right:18px;font-size:11px;letter-spacing:.16em;color:#8fae9f;font-weight:600}
+.doctor h2{font-size:clamp(26px,3vw,34px);margin-top:14px}
+.doctor h2 span{font-size:13.5px;font-weight:400;color:var(--mute);margin-left:8px;letter-spacing:0}
+.doctor .lead{margin-top:18px;font-size:15px;line-height:1.95;color:var(--ink-2);max-width:36em}
+.doctor blockquote{margin-top:28px;padding:18px 22px;background:var(--bg-2);border-left:2px solid var(--green);font-size:15px;line-height:1.9;color:var(--ink);border-radius:0 8px 8px 0}
+.cred{margin-top:28px;border-top:1px solid var(--line)}
+.cred div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.cred dt{color:var(--mute)}
+.cred dd{color:var(--ink-2)}
+
+/* FAQ */
+.faq{background:var(--bg-2)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.faq-side h2{font-size:clamp(26px,3.1vw,36px);margin-top:14px}
+.faq-side p{margin-top:18px;font-size:14.5px;line-height:1.9;color:var(--ink-2);max-width:20em}
+.faq-side .tel{display:inline-flex;flex-direction:column;margin-top:24px;font-size:19px;font-weight:600;letter-spacing:-0.01em}
+.faq-side .tel small{font-size:12px;font-weight:400;color:var(--mute);letter-spacing:0;margin-top:2px}
+.acc{display:grid;gap:10px}
+.acc details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.acc summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;padding:20px 54px 20px 22px;position:relative;font-size:15.5px;font-weight:500;line-height:1.6;transition:color .2s ease}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .q{font-size:12px;font-weight:600;color:var(--green);padding-top:3px;flex:none;letter-spacing:.04em}
+.acc summary::after{
+  content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;margin-top:-8px;
+  border-right:1.4px solid var(--mute);border-bottom:1.4px solid var(--mute);transform:rotate(45deg);transition:transform .25s ease;
+}
+.acc details[open] summary::after{transform:rotate(-135deg);margin-top:-4px}
+.acc details[open] summary{color:var(--green)}
+.acc .a{padding:0 54px 22px 22px;font-size:14.5px;line-height:1.95;color:var(--ink-2);max-width:46em}
+.acc .a b{font-weight:600;color:var(--ink)}
+
+/* 오시는 길 */
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.visit .panel{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,36px);background:#fff}
+.visit h2{font-size:clamp(26px,3vw,34px);margin-top:14px}
+.addr{margin-top:18px;font-size:15px;line-height:1.9;color:var(--ink-2)}
+.addr b{display:block;color:var(--ink);font-weight:600;font-size:15.5px}
+.tel-big{display:inline-flex;flex-direction:column;margin-top:22px;font-size:clamp(24px,2.6vw,29px);font-weight:600;letter-spacing:-0.01em}
+.tel-big small{font-size:11px;font-weight:500;letter-spacing:.1em;color:var(--mute);margin-bottom:4px}
+.dir{margin-top:22px;font-size:13.5px;line-height:2;color:var(--ink-2)}
+.dir li{padding-left:13px;position:relative}
+.dir li::before{content:"";position:absolute;left:0;top:.95em;width:4px;height:1px;background:var(--green)}
+.hours{border-top:1px solid var(--line)}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.hours dt{color:var(--ink-2)}
+.hours dd{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.hours div.closed dd{color:var(--mute);font-weight:400}
+.hours-note{margin-top:10px;font-size:12.5px;color:var(--mute);line-height:1.8}
+.naver-hub{margin-top:26px;display:grid;gap:8px}
+.naver-hub a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;font-size:14px;transition:border-color .2s ease,background .2s ease}
+.naver-hub a:hover{border-color:var(--green);background:var(--green-soft)}
+.naver-hub .k{display:flex;align-items:center;gap:10px}
+.naver-hub .badge{font-size:10px;font-weight:700;color:#fff;background:#03c75a;width:18px;height:18px;border-radius:4px;display:grid;place-items:center;flex:none;letter-spacing:0}
+.naver-hub .arrow{color:var(--mute);font-size:14px}
+.naver-hub a:hover .arrow{color:var(--green)}
+
+/* 푸터 */
+.foot{background:var(--dark);color:#8f97a1;padding-block:44px 40px;font-size:12.5px;line-height:1.9}
+.foot-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 40px;align-items:start}
+.foot .brand b{color:#dfe2e4;font-size:17px;font-weight:600}
+.foot .brand span{color:#7b838d}
+.foot .info{margin-top:10px}
+.foot .info span+span::before{content:"·";margin:0 7px;color:#3c434b}
+.foot .links{display:flex;gap:16px;flex-wrap:wrap;color:#c6cbd1}
+.foot .links a:hover{color:#fff}
+.foot-badge{grid-column:1/-1;margin-top:8px;padding-top:18px;border-top:1px solid #2a3037;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:11.5px;color:#6f7780}
+.foot-badge strong{font-weight:600;letter-spacing:.16em;font-size:10.5px;color:#aeb4bb}
+.foot-badge em{font-style:normal}
+
+/* 모바일 바 · 토스트 */
+.mobile-bar{display:none}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,14px);z-index:80;background:rgba(30,36,43,.96);color:#f4f4ef;font-size:13.5px;line-height:1.55;padding:13px 20px;border-radius:10px;max-width:calc(100% - 40px);text-align:center;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:0 16px 40px -20px rgba(0,0,0,.5)}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.toast b{color:#9fd3bd;font-weight:600}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+
+/* 반응형 */
+@media (max-width:960px){
+  .nav{gap:22px}
+  .hero-meta{gap:0 20px}
+  .hero-meta div+div{padding-left:20px}
+  .prep .wrap{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:900px){
+  .nav,.top .btn{display:none}
+  .menu-btn{display:flex}
+  .top-in{height:64px;gap:10px}
+  html{scroll-padding-top:76px}
+  .hero{padding-top:calc(64px + 26px)}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .hero h1{font-size:clamp(2rem,7.2vw,2.6rem);line-height:1.38}
+  .hero .lead{font-size:15px;margin-top:18px}
+  .cta-row{margin-top:26px}
+  .cta-row .btn{flex:1 1 150px}
+  .hero-meta{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;padding-top:16px}
+  .hero-meta div+div{padding-left:12px}
+  .hero-meta dt{font-size:10px}
+  .hero-meta dd{font-size:12px}
+  .hero-figure img{aspect-ratio:4/3;border-radius:14px}
+  .sec-head{grid-template-columns:minmax(0,1fr);align-items:start;gap:14px}
+  .sec-head .note{justify-self:start}
+  .treat-cards{grid-template-columns:minmax(0,1fr)}
+  .prep ul{grid-template-columns:minmax(0,1fr)}
+  .prep li+li{border-left:0;margin-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:12px;margin-top:12px}
+  .cat .wrap{grid-template-columns:minmax(0,1fr);gap:26px}
+  .doctor .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  .portrait{aspect-ratio:4/3.6;max-width:420px}
+  .faq-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .faq-side p{max-width:none}
+  .visit-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .foot-in{grid-template-columns:minmax(0,1fr);gap:16px}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+  .mobile-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(250,249,246,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:7px;height:62px;font-size:13.5px;font-weight:500;color:var(--ink-2)}
+  .mobile-bar a+a{border-left:1px solid var(--line)}
+  .mobile-bar a.primary{background:var(--green);color:#fff;font-weight:600}
+  .mobile-bar svg{width:16px;height:16px;opacity:.75}
+  .toast{bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (max-width:420px){
+  .hero-meta div+div{padding-left:9px}
+  .hero-meta dd{font-size:11.5px}
+  .btn{min-height:50px;padding:0 16px;font-size:14.5px}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- ╔══════════════════════════════════════════════════════════════════╗
+     ║  납품 시 5분 교체 영역 — 아래 6개 값만 바꾸면 페이지 전체에 반영됩니다.  ║
+     ║   ① 상호              name                                          ║
+     ║   ② 전화번호          phone                                         ║
+     ║   ③ 네이버 예약 URL   booking                                       ║
+     ║   ④ 네이버 플레이스   place                                         ║
+     ║   ⑤ 네이버 톡톡 URL   talk                                          ║
+     ║   ⑥ 네이버 블로그 URL blog                                          ║
+     ║  · 네이버 URL 을 비워두면 "샘플 안내" 토스트가 뜹니다.               ║
+     ║    값을 채우면 그 링크로 바로 이동합니다.                            ║
+     ║  · 주소·진료시간·약력은 본문에서 직접 수정하세요.                    ║
+     ║  · <head> 의 naver-site-verification 코드와 robots(noindex)도 확인.  ║
+     ╚══════════════════════════════════════════════════════════════════╝ -->
+<script>
+window.CLINIC = {
+  name:    "늘봄 동물병원",
+  phone:   "02-0000-0000",
+  booking: "",   /* 예) https://booking.naver.com/booking/13/bizes/000000 */
+  place:   "",   /* 예) https://map.naver.com/p/entry/place/00000000 */
+  talk:    "",   /* 예) https://talk.naver.com/ct/wc0000 */
+  blog:    ""    /* 예) https://blog.naver.com/neulbom-vet */
+};
+</script>
+<!-- ══════════════════ 교체 영역 끝 ══════════════════ -->
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="늘봄 동물병원 홈">
+      <b data-cfg="name">늘봄 동물병원</b><span>NEULBOM VETERINARY CLINIC</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#treatment">진료안내</a>
+      <a href="#doctor">의료진</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a class="btn btn-green" href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">네이버 예약</a>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#treatment">진료안내</a>
+    <a href="#doctor">의료진</a>
+    <a href="#faq">자주 묻는 질문</a>
+    <a href="#visit">오시는 길</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><i></i>서울 마포 · 동물병원</p>
+        <h1>아이가 말하지 못하는 것을,<br>보호자와 함께 살핍니다</h1>
+        <p class="lead">
+          나이와 생활 환경, 최근의 작은 변화부터 여쭙습니다.
+          낯선 곳에서 긴장하는 아이가 편안히 검사받을 수 있도록
+          고양이 전용 대기실과 진료실을 따로 운영하고, 진료 순서를 미리 안내드립니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-green" href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">
+            네이버 예약
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-line" href="#" data-cfg="talk" data-toast="샘플 페이지입니다. 실제 네이버 톡톡 링크는 납품 시 연결됩니다.">네이버 톡톡 문의</a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>평일 진료</dt><dd>09:00 – 19:00</dd></div>
+          <div><dt>토요일</dt><dd>09:00 – 17:00</dd></div>
+          <div><dt>고양이 전용</dt><dd>대기실 · 진료실</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-figure reveal">
+        <img src="vet-clinic.jpg" width="800" height="450" alt="늘봄 동물병원 대기 공간. 흰 강아지와 고양이가 나란히 앉아 있습니다." fetchpriority="high">
+        <div class="tag"><b>진료 안내</b>예약제로 운영 · 대기 없이 진료</div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 진료 -->
+  <section class="sec" id="treatment">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Treatment</p>
+          <h2>주요 진료</h2>
+        </div>
+        <p class="note">
+          예방과 검진을 중심으로 보고, 필요하면 <b>수술 전 검사와 마취 상담</b>을 먼저 진행합니다.
+          모든 치료는 보호자와 상의한 뒤에 결정합니다.
+        </p>
+      </div>
+
+      <div class="treat-cards">
+        <article class="card reveal">
+          <p class="num">01</p>
+          <h3>예방 · 내과</h3>
+          <p>예방접종과 구충, 심장사상충 예방을 아이의 나이와 생활에 맞춰 안내합니다. 구토·설사·기침 같은 증상은 원인을 확인한 뒤 치료 방향을 정합니다.</p>
+          <ul class="tags"><li>예방접종</li><li>구충 · 심장사상충</li><li>급성 증상 진료</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="num">02</p>
+          <h3>종합 건강검진</h3>
+          <p>혈액검사와 방사선, 초음파로 몸 상태를 확인합니다. 7세 이상은 노령 검진 항목을 더해 진행하고, 결과지는 같은 날 보호자에게 직접 설명합니다.</p>
+          <ul class="tags"><li>혈액 · 영상검사</li><li>노령견 · 노령묘</li><li>결과 설명</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="num">03</p>
+          <h3>치과 · 외과</h3>
+          <p>스케일링과 발치, 중성화 수술, 단순 종양 절제를 합니다. 마취 전 검사를 먼저 하고, 회복까지의 과정을 보호자에게 문서로 안내합니다.</p>
+          <ul class="tags"><li>스케일링</li><li>중성화 수술</li><li>마취 전 검사</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="num">04</p>
+          <h3>고양이 친화 진료</h3>
+          <p>고양이 전용 대기실과 진료실을 따로 운영합니다. 페로몬과 수건으로 덮는 방식으로 진료하고, 강아지와 마주치지 않도록 동선을 나눕니다.</p>
+          <ul class="tags"><li>전용 대기실</li><li>저소음 진료</li><li>동선 분리</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 진료 전 준비 -->
+  <section class="prep">
+    <div class="wrap">
+      <h3><span>Before your visit</span>오실 때 챙기시면<br>진료가 더 정확해집니다</h3>
+      <ul>
+        <li><b>예방접종 수첩</b>마지막 접종일을 확인합니다</li>
+        <li><b>먹는 약 · 사료</b>사진으로 보여주셔도 됩니다</li>
+        <li><b>캣 캐리어</b>수건으로 덮어 주시면 덜 긴장합니다</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 고양이 친화 -->
+  <section class="sec cat">
+    <div class="wrap">
+      <figure class="reveal">
+        <img src="exam-room.jpg" width="1536" height="1024" alt="늘봄 동물병원 고양이 진료실. 창가 바구니 안에 고양이가 앉아 있습니다." loading="lazy">
+        <figcaption>고양이 진료실 — 창가의 바구니에 익숙해질 시간을 먼저 드립니다.</figcaption>
+      </figure>
+      <div>
+        <p class="label">Cat friendly</p>
+        <h2>고양이는<br>조용한 곳에서 덜 긴장합니다</h2>
+        <p>
+          고양이는 냄새와 소리에 예민합니다. 그래서 대기부터 진료까지 강아지와 동선을 나누고,
+          진료실에 들어온 뒤 바로 진찰하지 않습니다. 캐리어에서 스스로 나올 때까지 기다린 다음,
+          낮은 목소리로 천천히 접근합니다.
+        </p>
+        <ul>
+          <li><b>대기</b>고양이 전용 대기실, 페로몬 디퓨저</li>
+          <li><b>진료</b>수건으로 덮는 방식, 낮은 조도</li>
+          <li><b>입원</b>강아지 병동과 분리된 공간</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 의료진 -->
+  <section class="sec doctor" id="doctor">
+    <div class="wrap">
+      <figure class="portrait reveal">
+        <span class="no">01</span>
+        <svg viewBox="0 0 300 340" aria-hidden="true">
+          <circle cx="150" cy="126" r="54"/>
+          <path d="M36 340c0-62 51-112 114-112s114 50 114 112"/>
+        </svg>
+        <figcaption>원장 사진 — 납품 시 실제 사진으로 교체</figcaption>
+      </figure>
+
+      <div>
+        <p class="label">Doctor</p>
+        <h2>김늘봄 원장<span>수의사</span></h2>
+        <p class="lead">
+          아이들은 어디가 아픈지 말하지 못합니다. 그래서 보호자가 평소에 본 작은 변화가 가장 중요한 단서가 됩니다.
+          진료실에서는 그 이야기를 먼저 듣고, 검사가 왜 필요한지부터 설명합니다.
+        </p>
+        <p class="lead">
+          수술이나 입원이 필요할 때는 회복 과정과 비용을 미리 정리해 드립니다.
+          예상하지 못한 일이 생기지 않도록, 결정은 보호자와 함께 내립니다.
+        </p>
+        <blockquote>“보호자가 안심해야 아이도 편안합니다. 설명이 끝난 뒤에 치료를 시작합니다.”</blockquote>
+
+        <dl class="cred">
+          <div><dt>약력</dt><dd>수의사 면허 취득 (농림축산식품부)</dd></div>
+          <div><dt></dt><dd>내과 · 영상 진료 10년</dd></div>
+          <div><dt></dt><dd>전) 서울 마포 ○○동물의료센터 진료과장</dd></div>
+          <div><dt>소속</dt><dd>현) 늘봄 동물병원 대표원장</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec faq" id="faq">
+    <div class="wrap faq-grid">
+      <div class="faq-side">
+        <p class="label">FAQ</p>
+        <h2>자주 묻는 질문</h2>
+        <p>처음 오시는 보호자분들이 가장 많이 여쭤보는 네 가지입니다. 그 밖의 내용은 전화나 톡톡으로 문의해 주세요.</p>
+        <a class="tel" href="tel:02-0000-0000" data-tel>
+          <small>전화 문의</small>
+          <span data-cfg="phone">02-0000-0000</span>
+        </a>
+      </div>
+
+      <div class="acc reveal">
+        <details name="faq" open>
+          <summary><span class="q">Q1</span>초진은 얼마나 걸리나요?</summary>
+          <div class="a">
+            초진은 <b>30분 내외</b>입니다. 예방접종 기록과 지금 먹는 사료·약을 알려주시면 더 정확하게 볼 수 있습니다.
+            긴장이 심한 아이는 예약 시간을 따로 넉넉히 잡아 드리니 예약 시 말씀해 주세요.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q2</span>건강검진은 무엇을 확인하나요?</summary>
+          <div class="a">
+            기본 검진은 <b>40~60분</b>, 혈액·영상검사까지 포함하면 <b>1시간 30분</b> 정도 걸립니다.
+            체중과 체온, 치아, 피부, 심장과 폐 소리를 기본으로 보고, 나이에 따라 혈액검사와 초음파를 더합니다.
+            결과는 같은 날 보호자에게 직접 설명드립니다.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q3</span>강아지와 고양이 대기가 분리되나요?</summary>
+          <div class="a">
+            네. <b>고양이 전용 대기실과 진료실</b>을 따로 운영합니다. 강아지도 대형견과 소형견의 동선을 나누고,
+            대기 중 서로 마주치지 않도록 자리를 안내합니다. 진료 시간이 겹치지 않게 예약을 조정하기도 합니다.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q4</span>주차는 어떻게 하나요?</summary>
+          <div class="a">
+            건물 앞에 <b>3대</b> 주차할 수 있고, 만차일 때는 도보 2분 거리 공영주차장을 안내드립니다(진료 시 30분 지원).
+            캣 캐리어는 차에 두지 마시고 진료실까지 들고 들어오시는 것을 권합니다.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Visit</p>
+          <h2>오시는 길</h2>
+        </div>
+        <p class="note">진료 시간은 계절과 상황에 따라 달라질 수 있습니다. 방문 전 예약 또는 전화로 확인해 주세요.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="panel">
+          <p class="addr">
+            <b>서울 마포구 월드컵로 88, 늘봄빌딩 1층</b>
+            (망원동) · 6호선 마포구청역 2번 출구에서 도보 3분
+          </p>
+          <a class="tel-big" href="tel:02-0000-0000" data-tel><small>전화 문의</small><span data-cfg="phone">02-0000-0000</span></a>
+          <ul class="dir">
+            <li>6호선 마포구청역 2번 출구 → 직진 180m, 1층</li>
+            <li>건물 앞 주차 3대 · 공영주차장 도보 2분</li>
+            <li>야간·응급 상황은 전화로 먼저 연락해 주세요</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <dl class="hours">
+            <div><dt>평일</dt><dd>09:00 – 19:00</dd></div>
+            <div><dt>토요일</dt><dd>09:00 – 17:00</dd></div>
+            <div class="closed"><dt>일요일 · 공휴일</dt><dd>휴진</dd></div>
+          </dl>
+          <p class="hours-note">점심시간 12:30 – 13:30 · 접수는 진료 종료 30분 전까지입니다.</p>
+
+          <nav class="naver-hub" aria-label="네이버 채널">
+            <a href="#" data-cfg="place" data-toast="샘플 페이지입니다. 실제 네이버 플레이스 주소는 납품 시 연결됩니다.">
+              <span class="k"><i class="badge">N</i>네이버 지도(플레이스) 보기</span><span class="arrow">→</span>
+            </a>
+            <a href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">
+              <span class="k"><i class="badge">N</i>네이버 예약</span><span class="arrow">→</span>
+            </a>
+            <a href="#" data-cfg="blog" data-toast="샘플 페이지입니다. 실제 네이버 블로그 주소는 납품 시 연결됩니다.">
+              <span class="k"><i class="badge">N</i>원장님 네이버 블로그</span><span class="arrow">→</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="brand"><b data-cfg="name">늘봄 동물병원</b><span>NEULBOM VETERINARY CLINIC</span></p>
+      <p class="info">
+        <span>대표 김늘봄</span>
+        <span>사업자등록번호 000-00-00000</span>
+        <span>서울 마포구 월드컵로 88, 늘봄빌딩 1층</span>
+        <span>대표전화 <span data-cfg="phone">02-0000-0000</span></span>
+      </p>
+    </div>
+    <div class="links">
+      <a href="#visit">오시는 길</a>
+      <a href="#" data-toast="개인정보처리방침은 납품 시 고객사 내용으로 채워집니다.">개인정보처리방침</a>
+      <a href="#" data-toast="동물진료비 고지는 납품 시 고객사 내용으로 채워집니다.">진료비 안내</a>
+    </div>
+    <p class="foot-badge">
+      <strong>BRANDPROACH</strong>
+      <em>50만 원 표준형 홈페이지 샘플입니다. 상호·전화번호·네이버 링크를 교체하면 바로 사용할 수 있습니다.</em>
+    </p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:02-0000-0000" data-tel>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+    전화
+  </a>
+  <a href="#" class="primary" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">네이버 예약</a>
+  <a href="#visit">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    오시는 길
+  </a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var CFG = window.CLINIC || {};
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("is-on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("is-on"); }, 3400);
+  }
+
+  function applyConfig(){
+    if(CFG.name){
+      document.querySelectorAll('[data-cfg="name"]').forEach(function(el){ el.textContent = CFG.name; });
+    }
+    if(CFG.phone){
+      document.querySelectorAll('[data-cfg="phone"]').forEach(function(el){ el.textContent = CFG.phone; });
+      var digits = String(CFG.phone).replace(/[^0-9+]/g, "");
+      document.querySelectorAll("a[data-tel]").forEach(function(a){ a.href = "tel:" + digits; });
+    }
+    ["booking","place","talk","blog"].forEach(function(key){
+      var url = CFG[key];
+      if(!url) return;
+      document.querySelectorAll('[data-cfg="' + key + '"]').forEach(function(a){
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.removeAttribute("data-toast");
+      });
+    });
+  }
+
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("[data-toast]");
+    if(!el) return;
+    if(el.tagName === "A" && el.getAttribute("href") && el.getAttribute("href") !== "#") return;
+    e.preventDefault();
+    toast(el.getAttribute("data-toast"));
+  });
+
+  var top = document.getElementById("top");
+  var onScroll = function(){
+    if(window.scrollY > 8) top.classList.add("is-scrolled");
+    else top.classList.remove("is-scrolled");
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  var menuBtn = document.querySelector(".menu-btn");
+  var drawer = document.getElementById("drawer");
+  if(menuBtn && drawer){
+    menuBtn.addEventListener("click", function(){
+      var open = document.body.classList.toggle("menu-open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      menuBtn.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+    });
+    drawer.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        document.body.classList.remove("menu-open");
+        menuBtn.setAttribute("aria-expanded","false");
+      }
+    });
+  }
+
+  var items = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add("is-in"); });
+  }
+
+  applyConfig();
+})();
+</script>
+</body>
+</html>

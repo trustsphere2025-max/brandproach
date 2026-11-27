@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     BRANDPROACH 표준형 홈페이지 샘플 · 한의원
+     가상 상호 "온결 한의원" 으로 제작된 판매용 샘플입니다.
+     ============================================================ -->
+
+<title>온결 한의원 · 통증의 원인을 먼저 듣는 진료</title>
+<meta name="description" content="서울 강남 온결 한의원. 추나·체형교정, 교통사고 후 통증, 보약·면역, 여성·산후 진료를 환자의 생활에 맞춰 안내합니다. 네이버 예약과 톡톡 상담을 이용하실 수 있습니다.">
+
+<!-- [네이버 서치어드바이저] 납품 시 인증코드를 아래 content 값에 넣으세요.
+     네이버 서치어드바이저 > 사이트 등록 > 소유 확인 > HTML 태그 방식 -->
+<meta name="naver-site-verification" content="여기에_네이버_서치어드바이저_인증코드_입력">
+
+<!-- [샘플 단계] 검색 수집 차단. 납품(도메인 연결) 후에는 이 줄을 반드시 삭제하세요.
+     삭제하지 않으면 네이버·구글에 페이지가 노출되지 않습니다. -->
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="canonical" href="https://brandproach.vercel.app/samples/hanbang/">
+
+<!-- 카카오톡·네이버 공유 미리보기 (og:image 는 실제 도메인의 절대 주소) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="온결 한의원">
+<meta property="og:title" content="온결 한의원 · 통증의 원인을 먼저 듣는 진료">
+<meta property="og:description" content="추나·체형교정, 교통사고 후 통증, 보약·면역, 여성·산후 진료. 서울 강남 온결 한의원.">
+<meta property="og:image" content="https://brandproach.vercel.app/samples/hanbang/hanbang-clinic.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:url" content="https://brandproach.vercel.app/samples/hanbang/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231f1e1c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f9f7f2' font-family='serif'%3E%E6%BA%AB%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- 구조화 데이터: 상호·주소·전화·진료시간·네이버 채널(sameAs) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "온결 한의원",
+  "alternateName": "온결한의원",
+  "url": "https://brandproach.vercel.app/samples/hanbang/",
+  "image": "https://brandproach.vercel.app/samples/hanbang/hanbang-clinic.jpg",
+  "description": "추나·체형교정, 교통사고 후 통증, 보약·면역, 여성·산후 진료를 보는 서울 강남의 한의원입니다.",
+  "telephone": "+82-2-0000-0000",
+  "priceRange": "₩₩",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "테헤란로 123, 온결빌딩 3층",
+    "addressLocality": "강남구",
+    "addressRegion": "서울특별시",
+    "postalCode": "06234",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Friday"], "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday"], "opens": "09:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+  ],
+  "availableService": [
+    { "@type": "MedicalTherapy", "name": "추나요법" },
+    { "@type": "MedicalTherapy", "name": "침술" },
+    { "@type": "MedicalTherapy", "name": "뜸" },
+    { "@type": "MedicalTherapy", "name": "한약 처방" }
+  ],
+  "sameAs": [
+    "https://map.naver.com/p/entry/place/00000000",
+    "https://blog.naver.com/ongyeol-clinic",
+    "https://www.instagram.com/ongyeol_clinic"
+  ]
+}
+</script>
+
+<style>
+/* ---------------------------------------------------------
+   TYPE   제목 Noto Serif KR / 본문 Noto Sans KR
+   COLOUR 한지 아이보리 · 먹색 · 한방 우드 브론즈
+   --------------------------------------------------------- */
+:root{
+  --paper:#f9f7f2;
+  --paper-2:#f3efe6;
+  --paper-3:#ece5d6;
+  --ink:#1f1e1c;
+  --ink-2:#4b4741;
+  --mute:#807a6d;
+  --line:#e2dbcc;
+  --line-2:#d5cdba;
+  --bronze:#6b4f35;
+  --bronze-2:#8a6a4a;
+  --dark:#191816;
+  --dark-2:#121110;
+  --on-dark:#f3efe6;
+  --on-dark-mute:#a8a196;
+  --serif:"Noto Serif KR", "Nanum Myeongjo", serif;
+  --sans:"Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --pad:max(20px, 5vw);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:400 16px/1.75 var(--sans);
+  letter-spacing:-0.01em;word-break:keep-all;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.32;letter-spacing:-0.035em;text-wrap:balance}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--on-dark);padding:12px 18px;z-index:100}
+.skip:focus{left:12px;top:12px}
+
+/* ── 공통 라벨 ───────────────────────────── */
+.label{
+  font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;
+  color:var(--bronze);display:flex;align-items:center;gap:12px;
+}
+.label::after{content:"";flex:1;height:1px;background:var(--line-2);max-width:64px}
+.sec{padding-block:clamp(64px,8.5vw,124px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(20px,4vw,72px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);margin-top:16px}
+.sec-head .note{font-size:15px;color:var(--ink-2);line-height:1.85;max-width:34em;justify-self:end}
+.sec-head .note b{font-weight:500;color:var(--ink)}
+
+/* ── 버튼 ─────────────────────────────────── */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 24px;border-radius:2px;border:1px solid transparent;
+  font-size:15px;font-weight:500;letter-spacing:-0.01em;white-space:nowrap;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.btn svg{width:15px;height:15px;flex:none;opacity:.85}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:var(--bronze)}
+.btn-line{border-color:var(--line-2);color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--ink);background:rgba(31,30,28,.04)}
+.btn-bronze{background:var(--bronze);color:#fbf8f2}
+.btn-bronze:hover{background:var(--ink)}
+
+/* ── 헤더 ─────────────────────────────────── */
+.top{
+  position:fixed;inset:0 0 auto;z-index:50;
+  background:rgba(249,247,242,.92);
+  -webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid transparent;transition:border-color .25s ease,box-shadow .25s ease;
+}
+.top.is-scrolled{border-bottom-color:var(--line);box-shadow:0 1px 0 rgba(31,30,28,.02)}
+.top-in{display:flex;align-items:center;gap:28px;height:76px}
+.brand{display:flex;align-items:baseline;gap:8px;font-family:var(--serif);font-size:21px;letter-spacing:-0.04em;white-space:nowrap}
+.brand .mark{font-size:9px;letter-spacing:.16em;color:var(--bronze);font-family:var(--sans);font-weight:500;transform:translateY(-2px)}
+.nav{display:flex;gap:34px;margin-left:auto}
+.nav a{font-size:14.5px;color:var(--ink-2);padding:6px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px}
+.menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;margin-left:4px}
+.menu-btn span{display:block;width:20px;height:1.5px;background:var(--ink);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:20px;height:1.5px;background:var(--ink)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.drawer{display:none;border-top:1px solid var(--line);background:var(--paper);padding:8px var(--pad) 20px}
+.drawer a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.drawer a:last-child{border-bottom:0}
+.drawer[hidden]{display:none}
+body.menu-open .drawer{display:block}
+
+/* ── 히어로 ───────────────────────────────── */
+.hero{padding-top:calc(76px + clamp(40px,6vw,84px));padding-bottom:clamp(48px,6vw,88px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(28px,5vw,72px);align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.2em;color:var(--bronze);font-weight:500;margin-bottom:26px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--bronze)}
+.hero h1{font-size:clamp(2.35rem,4.7vw,4rem);line-height:1.28;letter-spacing:-0.045em}
+.hero .lead{margin-top:26px;font-size:16.5px;line-height:1.9;color:var(--ink-2);max-width:31em}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.hero-meta{
+  display:grid;grid-template-columns:repeat(3,auto);gap:0 34px;margin-top:46px;
+  padding-top:22px;border-top:1px solid var(--line);justify-content:start;
+}
+.hero-meta dt{font-size:11px;letter-spacing:.14em;color:var(--mute);margin-bottom:5px}
+.hero-meta dd{font-size:14px;color:var(--ink);letter-spacing:-0.01em}
+.hero-meta div+div{padding-left:34px;border-left:1px solid var(--line)}
+.hero-figure{position:relative}
+.hero-figure img{width:100%;aspect-ratio:4/3.35;object-fit:cover;object-position:52% 55%}
+.hero-figure figcaption{margin-top:14px;display:flex;gap:10px;align-items:baseline;font-size:12.5px;color:var(--mute);letter-spacing:0}
+.hero-figure figcaption::before{content:"";width:18px;height:1px;background:var(--line-2);transform:translateY(-4px);flex:none}
+
+/* ── 진료 과목 ────────────────────────────── */
+.treat{background:var(--paper-2);border-block:1px solid var(--line)}
+.treat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line-2)}
+.treat-item{
+  padding:clamp(28px,3.4vw,44px) clamp(4px,2.6vw,44px) clamp(28px,3.4vw,44px) 0;
+  border-bottom:1px solid var(--line-2);display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(16px,2.4vw,30px);
+}
+.treat-item:nth-child(odd){padding-right:clamp(20px,3.4vw,52px)}
+.treat-item:nth-child(even){padding-left:clamp(20px,3.4vw,52px);border-left:1px solid var(--line-2)}
+.treat-num{font-family:var(--serif);font-size:13px;color:var(--bronze);letter-spacing:.06em;padding-top:7px}
+.treat-item h3{font-size:clamp(20px,2.1vw,25px);letter-spacing:-0.035em}
+.treat-item p{margin-top:12px;font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 0;font-size:12.5px;color:var(--bronze);letter-spacing:0}
+.tags li{display:inline-flex;align-items:center}
+.tags li+li::before{content:"·";margin:0 8px;color:var(--line-2)}
+
+/* ── 공간 사진 ────────────────────────────── */
+.space{padding-block:clamp(56px,7vw,96px)}
+.space figure{margin:0}
+.space img{width:100%;aspect-ratio:2.5/1;object-fit:cover;object-position:50% 62%}
+.space .cap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(16px,4vw,64px);margin-top:26px}
+.space .cap .label{margin-bottom:0}
+.space .cap p{font-size:14.5px;line-height:1.9;color:var(--ink-2);max-width:40em}
+
+/* ── 원장 소개 ────────────────────────────── */
+.doctor{background:var(--dark);color:var(--on-dark);padding-block:clamp(72px,9vw,132px)}
+.doctor .wrap{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,80px);align-items:start}
+.portrait{
+  position:relative;background:#2a2723;border:1px solid #3a3530;
+  aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;
+}
+.portrait svg{width:74%;max-width:280px;height:auto;fill:none;stroke:#a08363;stroke-width:1.05;opacity:.5}
+.portrait figcaption{position:absolute;left:16px;bottom:14px;font-size:11.5px;letter-spacing:.02em;color:#8b8377}
+.portrait .no{position:absolute;top:16px;right:18px;font-family:var(--serif);font-size:11px;letter-spacing:.2em;color:#8b8377}
+.doctor .label{color:#b9946f}
+.doctor .label::after{background:#4a433a}
+.doctor h2{font-size:clamp(27px,3.2vw,38px);margin-top:16px;color:var(--on-dark)}
+.doctor h2 span{font-family:var(--sans);font-size:14px;font-weight:300;letter-spacing:.02em;color:var(--on-dark-mute);margin-left:10px}
+.doctor .lead{margin-top:22px;font-size:15.5px;line-height:1.95;color:#cfc8bb;max-width:36em}
+.doctor blockquote{
+  margin:38px 0 0;padding:22px 0 0 22px;border-left:1px solid #4a433a;
+  font-family:var(--serif);font-size:clamp(16px,1.7vw,19px);line-height:1.8;
+  letter-spacing:-0.03em;color:#e6dfd2;max-width:34em;
+}
+.cred{margin-top:38px;border-top:1px solid #3a3530}
+.cred div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid #302b26;font-size:13.5px}
+.cred dt{color:#8b8377;letter-spacing:0}
+.cred dd{color:#d8d1c4}
+
+/* ── FAQ ──────────────────────────────────── */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(24px,5vw,80px);align-items:start}
+.faq-side h2{font-size:clamp(27px,3.2vw,38px);margin-top:16px}
+.faq-side p{margin-top:20px;font-size:14.5px;color:var(--ink-2);line-height:1.9;max-width:22em}
+.faq-side .tel{display:inline-flex;align-items:baseline;gap:8px;margin-top:22px;font-family:var(--serif);font-size:19px;letter-spacing:.01em;border-bottom:1px solid var(--line-2);padding-bottom:4px}
+.faq-side .tel small{font-family:var(--sans);font-size:12px;color:var(--mute);letter-spacing:.02em}
+.acc{border-top:1px solid var(--line-2)}
+.acc details{border-bottom:1px solid var(--line-2)}
+.acc summary{
+  list-style:none;cursor:pointer;display:flex;gap:18px;align-items:flex-start;
+  padding:24px 40px 24px 0;position:relative;font-size:16px;font-weight:500;line-height:1.6;
+}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .q{font-family:var(--serif);font-size:13px;color:var(--bronze);padding-top:4px;flex:none}
+.acc summary::after{
+  content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;margin-top:-7px;
+  border-right:1.2px solid var(--ink-2);border-bottom:1.2px solid var(--ink-2);
+  transform:rotate(45deg);transition:transform .25s ease;
+}
+.acc details[open] summary::after{transform:rotate(-135deg);margin-top:-4px}
+.acc details[open] summary{color:var(--ink)}
+.acc .a{padding:0 40px 26px 40px;font-size:14.5px;line-height:1.95;color:var(--ink-2);max-width:44em}
+.acc .a b{font-weight:500;color:var(--ink)}
+
+/* ── 오시는 길 ────────────────────────────── */
+.visit{background:var(--dark);color:var(--on-dark);padding-block:clamp(64px,8vw,112px)}
+.visit .label{color:#b9946f}
+.visit .label::after{background:#4a433a}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.visit h2{font-size:clamp(27px,3.2vw,38px);margin-top:16px;color:var(--on-dark)}
+.addr{margin-top:26px;font-size:15px;line-height:1.95;color:#cfc8bb}
+.addr b{display:block;color:var(--on-dark);font-weight:400;font-size:16px;letter-spacing:-0.01em}
+.tel-big{display:block;margin-top:26px;font-family:var(--serif);font-size:clamp(26px,3vw,34px);letter-spacing:.005em;color:var(--on-dark)}
+.tel-big small{font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:#8b8377;display:block;margin-bottom:8px}
+.dir{margin-top:26px;font-size:13.5px;color:#a8a196;line-height:2}
+.dir li{display:block;padding-left:14px;position:relative}
+.dir li::before{content:"";position:absolute;left:0;top:.95em;width:4px;height:1px;background:#6a6459}
+.hours{border-top:1px solid #3a3530}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:14px 2px;border-bottom:1px solid #302b26;font-size:14px}
+.hours dt{color:#a8a196}
+.hours dd{color:#e6dfd2;font-variant-numeric:tabular-nums}
+.hours div.closed dd{color:#8b8377}
+.hours-note{margin-top:12px;font-size:12.5px;color:#8b8377;line-height:1.8}
+.naver-hub{margin-top:34px;border-top:1px solid #3a3530}
+.naver-hub a{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:16px 2px;border-bottom:1px solid #302b26;font-size:14.5px;color:#e6dfd2;
+  transition:color .2s ease,padding .2s ease;
+}
+.naver-hub a:hover{color:#c9a578;padding-left:6px}
+.naver-hub .k{display:flex;align-items:center;gap:10px}
+.naver-hub .badge{
+  font-size:10px;letter-spacing:.06em;font-weight:500;color:#0e1113;background:#03c75a;
+  padding:2px 6px;border-radius:2px;flex:none;
+}
+.naver-hub .arrow{color:#8b8377;font-size:15px;transition:transform .2s ease}
+.naver-hub a:hover .arrow{transform:translateX(3px);color:#c9a578}
+
+/* ── 푸터 ─────────────────────────────────── */
+.foot{background:var(--dark-2);color:#8b8377;padding-block:44px 40px;font-size:12.5px;line-height:1.9}
+.foot-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:start}
+.foot .brand{font-size:17px;color:#cfc8bb;margin-bottom:12px}
+.foot .info span+span::before{content:"·";margin:0 7px;color:#4a433a}
+.foot .links{display:flex;gap:16px;flex-wrap:wrap;color:#cfc8bb}
+.foot .links a:hover{color:#fff}
+.foot .links a b{font-weight:500}
+.foot-badge{
+  grid-column:1/-1;margin-top:12px;padding-top:20px;border-top:1px solid #262320;
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:11.5px;color:#6f695f;letter-spacing:.01em;
+}
+.foot-badge strong{font-family:var(--sans);font-weight:500;letter-spacing:.16em;font-size:10.5px;color:#a8a196}
+.foot-badge em{font-style:normal;color:#8b8377}
+
+/* ── 모바일 하단 바 · 토스트 ──────────────── */
+.mobile-bar{display:none}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,14px);z-index:80;
+  background:rgba(25,24,22,.95);color:#f3efe6;font-size:13.5px;line-height:1.55;
+  padding:13px 20px;border-radius:2px;max-width:calc(100% - 40px);text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  box-shadow:0 16px 40px -20px rgba(0,0,0,.6);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+.toast b{color:#c9a578;font-weight:500}
+
+/* ── 등장 ─────────────────────────────────── */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+
+/* ── 반응형 ───────────────────────────────── */
+@media (max-width:1080px){
+  .nav{gap:24px}
+  .hero-meta{gap:0 22px}
+  .hero-meta div+div{padding-left:22px}
+}
+@media (max-width:900px){
+  .nav,.top .btn{display:none}
+  .menu-btn{display:flex}
+  .top-in{height:64px;gap:12px}
+  html{scroll-padding-top:76px}
+  .hero{padding-top:calc(64px + 34px)}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:34px}
+  .hero h1{font-size:clamp(2.1rem,7.4vw,2.9rem)}
+  .hero .lead{font-size:15.5px;margin-top:20px}
+  .cta-row{margin-top:28px}
+  .cta-row .btn{flex:1 1 160px}
+  .hero-meta{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:34px;padding-top:18px}
+  .hero-meta div+div{padding-left:14px}
+  .hero-meta dt{font-size:10px;letter-spacing:.1em}
+  .hero-meta dd{font-size:12.5px}
+  .hero-figure img{aspect-ratio:4/3}
+  .sec-head{grid-template-columns:minmax(0,1fr);align-items:start;gap:16px}
+  .sec-head .note{justify-self:start}
+  .treat-grid{grid-template-columns:minmax(0,1fr)}
+  .treat-item,.treat-item:nth-child(odd),.treat-item:nth-child(even){padding:26px 0;border-left:0}
+  .space img{aspect-ratio:4/3}
+  .space .cap{grid-template-columns:minmax(0,1fr);gap:12px}
+  .doctor .wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+  .portrait{aspect-ratio:4/4.2;max-width:420px}
+  .cred div{grid-template-columns:84px minmax(0,1fr);gap:12px}
+  .faq-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .faq-side p{max-width:none}
+  .visit-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .foot-in{grid-template-columns:minmax(0,1fr);gap:18px}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+  .mobile-bar{
+    display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(249,247,242,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);
+  }
+  .mobile-bar a{
+    display:flex;align-items:center;justify-content:center;gap:7px;height:62px;
+    font-size:13.5px;font-weight:500;color:var(--ink-2);
+  }
+  .mobile-bar a+a{border-left:1px solid var(--line)}
+  .mobile-bar a.primary{color:var(--ink);font-weight:700}
+  .mobile-bar svg{width:16px;height:16px;opacity:.7}
+  .toast{bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (max-width:420px){
+  .hero-meta{gap:0}
+  .hero-meta div+div{padding-left:10px}
+  .hero-meta dd{font-size:11.5px}
+  .btn{min-height:50px;padding:0 16px;font-size:14.5px}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- ╔══════════════════════════════════════════════════════════════════╗
+     ║  납품 시 5분 교체 영역 — 아래 6개 값만 바꾸면 페이지 전체에 반영됩니다.  ║
+     ║                                                                    ║
+     ║   ① 상호              name                                          ║
+     ║   ② 전화번호          phone                                         ║
+     ║   ③ 네이버 예약 URL   booking                                       ║
+     ║   ④ 네이버 플레이스   place                                         ║
+     ║   ⑤ 네이버 톡톡 URL   talk                                          ║
+     ║   ⑥ 네이버 블로그 URL blog                                          ║
+     ║                                                                    ║
+     ║  · 네이버 URL 을 비워두면 "샘플 안내" 토스트가 뜹니다.               ║
+     ║    값을 채우면 그 링크로 바로 이동합니다.                            ║
+     ║  · 주소·진료시간·약력은 본문에서 직접 수정하세요.                    ║
+     ║  · <head> 의 naver-site-verification 코드와 robots(noindex)도 확인.  ║
+     ╚══════════════════════════════════════════════════════════════════╝ -->
+<script>
+window.CLINIC = {
+  name:    "온결 한의원",
+  phone:   "02-0000-0000",
+  booking: "",   /* 예) https://map.naver.com/p/... 또는 https://booking.naver.com/booking/13/bizes/000000 */
+  place:   "",   /* 예) https://map.naver.com/p/entry/place/00000000 */
+  talk:    "",   /* 예) https://talk.naver.com/ct/wc0000 */
+  blog:    ""    /* 예) https://blog.naver.com/ongyeol-clinic */
+};
+</script>
+<!-- ══════════════════ 교체 영역 끝 ══════════════════ -->
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="온결 한의원 홈">
+      <span data-cfg="name">온결 한의원</span><span class="mark">ONGGYEOL CLINIC</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#treatment">진료안내</a>
+      <a href="#doctor">원장소개</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a class="btn btn-dark" href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">네이버 예약</a>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#treatment">진료안내</a>
+    <a href="#doctor">원장소개</a>
+    <a href="#faq">자주 묻는 질문</a>
+    <a href="#visit">오시는 길</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">서울 강남 · 한의원</p>
+        <h1>통증의 원인을<br>먼저 듣는 진료</h1>
+        <p class="lead">
+          언제부터, 어떤 자세에서, 어떤 날에 더 아팠는지 먼저 여쭙습니다.
+          침과 추나, 한약을 환자의 생활과 체력에 맞춰 조합하고,
+          오늘 무엇을 하고 집에서 어떻게 관리할지 진료실에서 먼저 설명합니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">
+            네이버 예약 바로가기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-line" href="#" data-cfg="talk" data-toast="샘플 페이지입니다. 실제 네이버 톡톡 링크는 납품 시 연결됩니다.">
+            네이버 톡톡 문의
+          </a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>평일 진료</dt><dd>09:00 – 19:00</dd></div>
+          <div><dt>토요일</dt><dd>09:00 – 14:00</dd></div>
+          <div><dt>추나요법</dt><dd>건강보험 적용</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-figure reveal">
+        <img src="hanbang-clinic.jpg" width="1600" height="900" alt="온결 한의원 약제실. 나무 약장과 저울, 한약재가 놓인 책상." fetchpriority="high">
+        <figcaption>약제실 — 처방에 따라 그날 조제하고, 조제 일정을 함께 안내합니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 진료 과목 -->
+  <section class="sec treat" id="treatment">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Treatment</p>
+          <h2>주요 진료</h2>
+        </div>
+        <p class="note">
+          네 가지 진료를 중심으로 보며, 진료 중 다른 과의 검사가 필요하다고 판단되면
+          <b>협진과 검사를 먼저 안내</b>합니다. 모든 치료는 진찰 후에 결정합니다.
+        </p>
+      </div>
+
+      <div class="treat-grid">
+        <article class="treat-item reveal">
+          <span class="treat-num">01</span>
+          <div>
+            <h3>추나·체형교정</h3>
+            <p>오래 앉아 일하거나 아이를 자주 안는 분들의 허리·골반·어깨를 봅니다. 손으로 정렬을 확인하고, 무리하지 않는 범위에서 교정과 운동을 함께 안내합니다.</p>
+            <ul class="tags"><li>추나요법</li><li>골반·척추 교정</li><li>자세 평가</li></ul>
+          </div>
+        </article>
+
+        <article class="treat-item reveal">
+          <span class="treat-num">02</span>
+          <div>
+            <h3>교통사고 · 통증</h3>
+            <p>사고 직후의 목·허리 통증과 두통, 어지럼을 진료합니다. 보험 처리를 위해 필요한 진단서와 치료 확인서 발급도 함께 도와드립니다.</p>
+            <ul class="tags"><li>교통사고 후유증</li><li>침·뜸</li><li>보험 서류</li></ul>
+          </div>
+        </article>
+
+        <article class="treat-item reveal">
+          <span class="treat-num">03</span>
+          <div>
+            <h3>보약 · 면역</h3>
+            <p>잠과 소화, 피로를 기준으로 체질에 맞는 처방을 만듭니다. 4주 단위로 경과를 확인하며 약의 구성과 용량을 조정합니다.</p>
+            <ul class="tags"><li>체질 진단</li><li>탕약·환제</li><li>경과 관리</li></ul>
+          </div>
+        </article>
+
+        <article class="treat-item reveal">
+          <span class="treat-num">04</span>
+          <div>
+            <h3>여성 · 산후</h3>
+            <p>생리통과 산후 회복, 갱년기 증상을 진료합니다. 필요하면 산부인과 검사 결과를 함께 놓고 상담하며, 무리한 처방은 권하지 않습니다.</p>
+            <ul class="tags"><li>산후 보약</li><li>생리통·갱년기</li><li>체온 관리</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 공간 -->
+  <section class="space">
+    <div class="wrap">
+      <figure class="reveal">
+        <img src="treatment-room.jpg" width="1600" height="1066" alt="온결 한의원 진료실. 나무 침대와 린넨 시트, 창으로 들어오는 자연광." loading="lazy">
+        <figcaption class="cap">
+          <p class="label">Clinic</p>
+          <p>진료실은 한 번에 한 분만 모십니다. 침대와 기구는 진료 후마다 소독하고, 예약 간격을 두어 기다리지 않고 진료받으실 수 있도록 운영합니다.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 원장 소개 -->
+  <section class="doctor" id="doctor">
+    <div class="wrap">
+      <figure class="portrait reveal">
+        <span class="no">01</span>
+        <svg viewBox="0 0 300 340" aria-hidden="true">
+          <circle cx="150" cy="126" r="54"/>
+          <path d="M36 340c0-62 51-112 114-112s114 50 114 112"/>
+          <path d="M150 72c-20 0-32 14-32 30 0 8 4 14 8 18" stroke-linecap="round"/>
+        </svg>
+        <figcaption>원장 사진 — 납품 시 실제 사진으로 교체</figcaption>
+      </figure>
+
+      <div>
+        <p class="label">Doctor</p>
+        <h2>김온결 원장<span>한의사</span></h2>
+        <p class="lead">
+          진료는 짧게 끝낼 수 있어도, 설명은 짧게 끝내지 않으려 합니다.
+          같은 통증이라도 통증이 생긴 계기와 지금의 생활이 다르면 필요한 순서도 달라진다고 생각합니다.
+        </p>
+        <p class="lead">
+          침대에 누우시기 전에, 앉아서 이야기하는 시간을 충분히 둡니다.
+          오늘의 치료와 집에서의 관리, 다음 진료에서 확인할 것까지 진료실에서 정리해 드립니다.
+        </p>
+        <blockquote>“몸은 늘 먼저 이야기하고 있습니다. 그 이야기를 듣는 시간이 진료의 절반이라고 생각합니다.”</blockquote>
+
+        <dl class="cred">
+          <div><dt>약력</dt><dd>한의사 면허 취득 (보건복지부)</dd></div>
+          <div><dt></dt><dd>대한추나의학회 정회원</dd></div>
+          <div><dt></dt><dd>척추·관절·교통사고 후유증 진료 12년</dd></div>
+          <div><dt></dt><dd>전) 서울 강남구 ○○한의원 진료원장</dd></div>
+          <div><dt>소속</dt><dd>현) 온결 한의원 대표원장</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap faq-grid">
+      <div class="faq-side">
+        <p class="label">FAQ</p>
+        <h2>자주 묻는 질문</h2>
+        <p>처음 오시는 분들이 가장 많이 여쭤보는 네 가지입니다. 여기에 없는 내용은 전화나 톡톡으로 편하게 문의해 주세요.</p>
+        <a class="tel" href="tel:02-0000-0000" data-tel><span data-cfg="phone">02-0000-0000</span> <small>진료 중에는 통화가 어려울 수 있습니다</small></a>
+      </div>
+
+      <div class="acc reveal">
+        <details name="faq" open>
+          <summary><span class="q">Q1</span>초진은 얼마나 걸리나요?</summary>
+          <div class="a">
+            초진은 <b>30~40분</b> 정도입니다. 증상이 시작된 시점과 생활 습관을 먼저 여쭙고, 필요한 진찰과 치료 계획을 설명한 다음 치료를 시작합니다.
+            예약 시간에 맞춰 오시면 대기 없이 진료받으실 수 있습니다.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q2</span>추나요법도 건강보험이 되나요?</summary>
+          <div class="a">
+            네, 추나요법은 <b>건강보험이 적용</b>됩니다. 다만 적용 대상과 치료 부위, 연간 횟수에 제한이 있어 진찰 후 환자분의 상태에 따라 자세히 안내드립니다.
+            본인부담금은 치료 부위와 횟수에 따라 달라집니다.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q3</span>실비보험 청구가 가능한가요?</summary>
+          <div class="a">
+            진료비 영수증과 진료비 세부내역서를 발급해 드립니다. 다만 보험사와 가입 시기, 특약에 따라 보장 범위가 다르므로
+            <b>청구 전에 가입하신 보험사에 먼저 확인</b>하시는 것이 정확합니다.
+          </div>
+        </details>
+        <details name="faq">
+          <summary><span class="q">Q4</span>주차는 어떻게 하나요?</summary>
+          <div class="a">
+            건물 지하 주차장을 이용하실 수 있고, 진료 시 <b>1시간 무료</b>입니다. 만차일 때는 도보 2분 거리의 공영주차장을 안내드립니다.
+            주차 등록은 1층 안내데스크에서 진료 후에 하실 수 있습니다.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="label">Visit</p>
+        <h2>오시는 길</h2>
+        <p class="addr">
+          <b>서울 강남구 테헤란로 123, 온결빌딩 3층</b>
+          (역삼동) · 2호선 강남역 11번 출구에서 도보 4분
+        </p>
+        <a class="tel-big" href="tel:02-0000-0000" data-tel><small>전화 문의</small><span data-cfg="phone">02-0000-0000</span></a>
+        <ul class="dir">
+          <li>지하철 2호선·신분당선 강남역 11번 출구 → 직진 250m</li>
+          <li>건물 지하 주차장 이용 · 진료 시 1시간 무료</li>
+          <li>엘리베이터 3층 하차 후 우측</li>
+        </ul>
+      </div>
+
+      <div>
+        <dl class="hours">
+          <div><dt>월 · 수 · 금</dt><dd>09:00 – 19:00</dd></div>
+          <div><dt>화 · 목 (야간진료)</dt><dd>09:00 – 21:00</dd></div>
+          <div><dt>토요일</dt><dd>09:00 – 14:00</dd></div>
+          <div class="closed"><dt>일요일 · 공휴일</dt><dd>휴진</dd></div>
+        </dl>
+        <p class="hours-note">점심시간 13:00 – 14:00 · 접수는 진료 종료 30분 전까지입니다.</p>
+
+        <nav class="naver-hub" aria-label="네이버 채널">
+          <a href="#" data-cfg="place" data-toast="샘플 페이지입니다. 실제 네이버 플레이스 주소는 납품 시 연결됩니다.">
+            <span class="k"><i class="badge">N</i>네이버 지도(플레이스) 보기</span><span class="arrow">→</span>
+          </a>
+          <a href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">
+            <span class="k"><i class="badge">N</i>네이버 예약</span><span class="arrow">→</span>
+          </a>
+          <a href="#" data-cfg="blog" data-toast="샘플 페이지입니다. 실제 네이버 블로그 주소는 납품 시 연결됩니다.">
+            <span class="k"><i class="badge">N</i>원장님 네이버 블로그 칼럼</span><span class="arrow">→</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="brand"><span data-cfg="name">온결 한의원</span></p>
+      <p class="info">
+        <span>대표 김온결</span>
+        <span>사업자등록번호 000-00-00000</span>
+        <span>서울 강남구 테헤란로 123, 온결빌딩 3층</span>
+        <span>대표전화 <span data-cfg="phone">02-0000-0000</span></span>
+      </p>
+    </div>
+    <div class="links">
+      <a href="#visit"><b>오시는 길</b></a>
+      <a href="#" data-toast="개인정보처리방침은 납품 시 고객사 내용으로 채워집니다.">개인정보처리방침</a>
+      <a href="#" data-toast="비급여 진료비용 고지는 납품 시 고객사 내용으로 채워집니다.">비급여 진료비용</a>
+    </div>
+    <p class="foot-badge">
+      <strong>BRANDPROACH</strong>
+      <em>50만 원 표준형 홈페이지 샘플입니다. 상호·전화번호·네이버 링크를 교체하면 바로 사용할 수 있습니다.</em>
+    </p>
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 바 -->
+<div class="mobile-bar">
+  <a href="tel:02-0000-0000" data-tel>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+    전화
+  </a>
+  <a href="#" class="primary" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">네이버 예약</a>
+  <a href="#visit">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    오시는 길
+  </a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var CFG = window.CLINIC || {};
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.innerHTML = msg;
+    toastEl.classList.add("is-on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("is-on"); }, 3400);
+  }
+
+  /* ① 상호 ② 전화 ③~⑥ 네이버 링크 반영 */
+  function applyConfig(){
+    document.querySelectorAll('[data-cfg="name"]').forEach(function(el){ el.textContent = CFG.name || el.textContent; });
+
+    if(CFG.phone){
+      document.querySelectorAll('[data-cfg="phone"]').forEach(function(el){ el.textContent = CFG.phone; });
+      var digits = String(CFG.phone).replace(/[^0-9+]/g, "");
+      document.querySelectorAll("a[data-tel]").forEach(function(a){ a.href = "tel:" + digits; });
+    }
+
+    ["booking","place","talk","blog"].forEach(function(key){
+      var url = CFG[key];
+      if(!url) return;
+      document.querySelectorAll('[data-cfg="' + key + '"]').forEach(function(a){
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.removeAttribute("data-toast");
+      });
+    });
+  }
+
+  /* 샘플 상태 링크 → 안내 토스트 */
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("[data-toast]");
+    if(!el) return;
+    if(el.tagName === "A" && el.getAttribute("href") && el.getAttribute("href") !== "#") return;
+    e.preventDefault();
+    toast(el.getAttribute("data-toast"));
+  });
+
+  /* 헤더 스크롤 상태 */
+  var top = document.getElementById("top");
+  var onScroll = function(){
+    if(window.scrollY > 8) top.classList.add("is-scrolled");
+    else top.classList.remove("is-scrolled");
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  /* 모바일 메뉴 */
+  var menuBtn = document.querySelector(".menu-btn");
+  var drawer = document.getElementById("drawer");
+  if(menuBtn && drawer){
+    menuBtn.addEventListener("click", function(){
+      var open = document.body.classList.toggle("menu-open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      menuBtn.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+    });
+    drawer.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        document.body.classList.remove("menu-open");
+        menuBtn.setAttribute("aria-expanded","false");
+      }
+    });
+  }
+
+  /* 등장 효과 */
+  var items = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add("is-in"); });
+  }
+
+  applyConfig();
+})();
+</script>
+</body>
+</html>
