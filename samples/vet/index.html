@@ -177,8 +177,8 @@ body.menu-open .drawer{display:block}
 .hero-meta dd{font-size:13.5px;color:var(--ink)}
 .hero-meta div+div{padding-left:30px;border-left:1px solid var(--line-2)}
 .hero-figure{position:relative;margin:0}
-.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:18px}
-.hero-figure .tag{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:10px;padding:10px 14px;font-size:12.5px;line-height:1.5;color:var(--ink);box-shadow:0 10px 24px -18px rgba(0,0,0,.5)}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:var(--r)}
+.hero-figure .tag{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.94);border-radius:8px;padding:9px 13px;font-size:12.5px;line-height:1.5;color:var(--ink);box-shadow:0 10px 24px -18px rgba(0,0,0,.5)}
 .hero-figure .tag b{font-weight:600;color:var(--green);display:block;font-size:11px;letter-spacing:.04em;margin-bottom:2px}
 
 /* 진료 */
@@ -216,8 +216,8 @@ body.menu-open .drawer{display:block}
 
 /* 의료진 */
 .doctor .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(26px,5vw,72px);align-items:start}
-.portrait{position:relative;background:#e2ebe4;border:1px solid #cfdfd3;border-radius:var(--r);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;margin:0}
-.portrait .mount{width:calc(100% - 52px);height:calc(100% - 82px);border:1px solid #b9d0c3;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.portrait{position:relative;background:#dfeae2;border:1px solid #cadbd0;border-radius:var(--r);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;margin:0}
+.portrait .mount{width:calc(100% - 52px);height:calc(100% - 82px);background:#f8faf7;border:1px solid #c2d6c8;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 .portrait .mono{font-size:38px;font-weight:600;line-height:1;color:#4f7f6b;letter-spacing:.04em}
 .portrait .mount-note{font-size:9.5px;letter-spacing:.3em;color:#6d9280;text-transform:uppercase}
 .portrait figcaption{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font-size:11.5px;color:#526f5f}
@@ -253,7 +253,7 @@ body.menu-open .drawer{display:block}
 
 /* 오시는 길 */
 .visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.visit .panel{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,36px);background:#fff}
+.visit .panel{border:1px solid #dedfd4;border-radius:var(--r);padding:clamp(24px,3vw,36px);background:#fff}
 .visit h2{font-size:clamp(26px,3vw,34px);margin-top:14px}
 .addr{margin-top:18px;font-size:15px;line-height:1.9;color:var(--ink-2)}
 .addr b{display:block;color:var(--ink);font-weight:600;font-size:15.5px}
