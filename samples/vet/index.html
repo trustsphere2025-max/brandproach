@@ -117,7 +117,7 @@ h1,h2,h3{font-weight:600;line-height:1.32;letter-spacing:-0.04em;text-wrap:balan
 ul,ol{margin:0;padding:0;list-style:none}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.wrap{width:100%;max-width:calc(var(--maxw) + 2 * var(--pad));margin-inline:auto;padding-inline:var(--pad)}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:100}
 .skip:focus{left:12px;top:12px}
 
@@ -169,7 +169,7 @@ body.menu-open .drawer{display:block}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(28px,5vw,68px);align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--green);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin-bottom:24px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--green);flex:none}
-.hero h1{font-size:clamp(1.9rem,3.9vw,3.25rem);line-height:1.36;letter-spacing:-0.045em}
+.hero h1{font-size:clamp(1.85rem,3.5vw,3.05rem);line-height:1.4;letter-spacing:-0.045em}
 .hero .lead{margin-top:24px;font-size:16px;line-height:1.9;color:var(--ink-2);max-width:30em}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
 .hero-meta{display:grid;grid-template-columns:repeat(3,auto);gap:0 30px;margin-top:42px;padding-top:20px;border-top:1px solid var(--line-2);justify-content:start}
@@ -216,11 +216,11 @@ body.menu-open .drawer{display:block}
 
 /* 의료진 */
 .doctor .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(26px,5vw,72px);align-items:start}
-.portrait{position:relative;background:#e9f0ea;border:1px solid #d8e3da;border-radius:var(--r);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;margin:0}
-.portrait .mount{width:calc(100% - 52px);height:calc(100% - 82px);border:1px solid #ccddd2;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
-.portrait .mono{font-size:38px;font-weight:600;line-height:1;color:#9ab6a7;letter-spacing:.04em}
-.portrait .mount-note{font-size:9.5px;letter-spacing:.3em;color:#9bb3a7;text-transform:uppercase}
-.portrait figcaption{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font-size:11.5px;color:#7d9488}
+.portrait{position:relative;background:#e2ebe4;border:1px solid #cfdfd3;border-radius:var(--r);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;margin:0}
+.portrait .mount{width:calc(100% - 52px);height:calc(100% - 82px);border:1px solid #b9d0c3;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.portrait .mono{font-size:38px;font-weight:600;line-height:1;color:#6f9583;letter-spacing:.04em}
+.portrait .mount-note{font-size:9.5px;letter-spacing:.3em;color:#7ba08e;text-transform:uppercase}
+.portrait figcaption{position:absolute;left:0;bottom:16px;width:100%;text-align:center;font-size:11.5px;color:#61806f}
 .doctor h2{font-size:clamp(26px,3vw,34px);margin-top:14px}
 .doctor h2 span{font-size:13.5px;font-weight:400;color:var(--mute);margin-left:8px;letter-spacing:0}
 .doctor .lead{margin-top:18px;font-size:15px;line-height:1.95;color:var(--ink-2);max-width:36em}
@@ -262,6 +262,7 @@ body.menu-open .drawer{display:block}
 .dir{margin-top:22px;font-size:13.5px;line-height:2;color:var(--ink-2)}
 .dir li{padding-left:13px;position:relative}
 .dir li::before{content:"";position:absolute;left:0;top:.95em;width:4px;height:1px;background:var(--green)}
+.panel-note{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;line-height:1.85;color:var(--mute)}
 .hours{border-top:1px solid var(--line)}
 .hours div{display:flex;justify-content:space-between;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:14px}
 .hours dt{color:var(--ink-2)}
@@ -411,7 +412,7 @@ window.CLINIC = {
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow"><i></i>서울 마포 · 동물병원</p>
-        <h1>아이가 말하지 못하는 것을,<br>보호자와 함께 살핍니다</h1>
+        <h1>말하지 못하는 것을,<br>보호자와 함께 살핍니다</h1>
         <p class="lead">
           나이와 생활 환경, 최근의 작은 변화부터 여쭙습니다.
           낯선 곳에서 긴장하는 아이가 편안히 검사받을 수 있도록
@@ -624,6 +625,7 @@ window.CLINIC = {
             <li>건물 앞 주차 3대 · 공영주차장 도보 2분</li>
             <li>야간·응급 상황은 전화로 먼저 연락해 주세요</li>
           </ul>
+          <p class="panel-note">예약 없이 방문하셔도 진료할 수 있지만, 아이가 긴장하지 않도록 예약 시간에 맞춰 오시는 것을 권합니다.</p>
         </div>
 
         <div class="panel">

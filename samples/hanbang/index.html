@@ -119,7 +119,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.32;letter-spacin
 ul,ol{margin:0;padding:0;list-style:none}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
-.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.wrap{width:100%;max-width:calc(var(--maxw) + 2 * var(--pad));margin-inline:auto;padding-inline:var(--pad)}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--on-dark);padding:12px 18px;z-index:100}
 .skip:focus{left:12px;top:12px}
 
@@ -208,7 +208,7 @@ body.menu-open .drawer{display:block}
 .treat-item:nth-child(even){padding-left:clamp(20px,3.4vw,52px);border-left:1px solid var(--line-2)}
 .treat-num{font-family:var(--serif);font-size:13px;color:var(--bronze);letter-spacing:.06em;padding-top:7px}
 .treat-item h3{font-size:clamp(20px,2.1vw,25px);letter-spacing:-0.035em}
-.treat-item p{margin-top:12px;font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.treat-item p{margin-top:12px;font-size:14.5px;line-height:1.85;color:var(--ink-2);max-width:34em}
 .tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 0;font-size:12.5px;color:var(--bronze);letter-spacing:0}
 .tags li{display:inline-flex;align-items:center}
 .tags li+li::before{content:"·";margin:0 8px;color:var(--line-2)}
