@@ -115,6 +115,12 @@ details .a b{color:var(--ink)}
 .ind{border-radius:20px;padding:22px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
 .ind svg,.ind img{width:100%;height:112px;border-radius:12px;object-fit:cover;object-position:center;display:block}
 .ind ul{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}
+/* portfolio */
+.pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.pf article{border-radius:20px;padding:22px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.pf img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+.pf h3{font-size:17px}
+.pf p{margin:0;font-size:14px;color:var(--mute)}
 /* story */
 .story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
 .tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
@@ -154,9 +160,9 @@ input,select{font:16px "Noto Sans KR",sans-serif;padding:11px 12px;border:1.5px 
 .pagehead{padding-bottom:0}
 footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media(max-width:900px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}.steps,.inds{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(2)::after{display:none}.qhead,.story .wrap,.apply .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}.steps,.inds{grid-template-columns:repeat(2,minmax(0,1fr))}.pf{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(2)::after{display:none}.qhead,.story .wrap,.apply .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.top .wrap{flex-wrap:wrap;gap:4px 16px;padding-block:8px}.nav{order:3;width:100%;margin-left:0;gap:18px}.hero{grid-template-columns:minmax(0,1fr)}.scene{min-height:0}.trust .wrap{grid-template-columns:auto minmax(0,1fr)}.trust .go{grid-column:1/-1}}
-@media(max-width:520px){.svcs{grid-template-columns:minmax(0,1fr)}.steps,.inds,.books,.row2{grid-template-columns:minmax(0,1fr)}.step::after{display:none}.top .btn{display:none}}
+@media(max-width:520px){.svcs{grid-template-columns:minmax(0,1fr)}.steps,.inds,.pf,.books,.row2{grid-template-columns:minmax(0,1fr)}.ind svg,.ind img{height:150px}.step::after{display:none}.top .btn{display:none}}
 @media(prefers-reduced-motion:no-preference){.ans{animation:rise .7s ease-out .2s both}@keyframes rise{from{transform:translateY(14px)}to{transform:none}}}
 </style>
 </head>
@@ -260,6 +266,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <article class="ind"><svg viewBox="0 0 200 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="96" fill="#eeeafa"/><rect x="40" y="74" width="120" height="8" rx="4" fill="#8b6cf0"/><circle cx="100" cy="28" r="8" fill="#141414"/><path d="M100 36v22M100 44l-26-10M100 44l26-10M100 58l-16 16M100 58l16 16" stroke="#141414" stroke-width="5" stroke-linecap="round"/><circle cx="160" cy="24" r="10" fill="#ffe35a"/></svg><h3>요가·필라테스</h3><ul><li>체험 수업으로 이어지는 릴스</li><li>강사 소개·수업 분위기</li><li>18년 지도 경험을 살린 기획</li></ul></article>
   </div>
 </div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>실제 제작 포트폴리오</h2>
+  <p class="lead" style="margin-top:10px">업종별 고객의 질문을 첫 장에서 붙잡는 카드뉴스로 만듭니다. 직접 제작해 인스타그램에 올린 카드뉴스 첫 장입니다.</p>
+  <div class="pf">
+    <article><img src="portfolio-1.jpg" alt="한의원 목디스크·팔저림 증상 질문형 카드뉴스" loading="lazy" width="600" height="750"><h3>한의원 · 고객 증상 질문형</h3><p>“목이 안 아픈데 목디스크”처럼 보호자가 미처 몰랐던 증상을 짚는 질문으로 시작해, 병원 상담 전에 궁금한 지점을 먼저 채워 줍니다.</p></article>
+    <article><img src="portfolio-2.jpg" alt="피부샵 스킨배리어 고민 해결형 카드뉴스" loading="lazy" width="600" height="750"><h3>피부·에스테틱 · 일상 고민 해결형</h3><p>“수분크림을 발라도 왜 당길까요?” 같은 고객의 일상 고민을 그대로 문장으로 세우고, 원인이 되는 피부 지식을 차분히 풀어냅니다.</p></article>
+    <article><img src="portfolio-3.jpg" alt="요가·필라테스 45+ 타깃 공감 매거진형 카드뉴스" loading="lazy" width="600" height="750"><h3>요가·필라테스 · 타깃 공감 매거진형</h3><p>40~50대 여성이 실제로 하는 생각을 매거진 문장으로 옮겨, “내 이야기”라고 느끼게 만드는 공감형 카드뉴스입니다.</p></article>
+  </div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="wrap cta"><a class="btn" href="#apply">무료 AEO 계정 진단 신청</a><small>우리 계정에 빠진 질문부터 확인해 보세요.</small></div></section>
 </div>
 
