@@ -289,6 +289,7 @@ body.menu-open .drawer{display:block}
 .dir{margin-top:26px;font-size:13.5px;color:#a8a196;line-height:2}
 .dir li{display:block;padding-left:14px;position:relative}
 .dir li::before{content:"";position:absolute;left:0;top:.95em;width:4px;height:1px;background:#6a6459}
+.visit-cta{margin-top:34px;min-height:50px}
 .hours{border-top:1px solid #3a3530}
 .hours div{display:flex;justify-content:space-between;gap:16px;padding:14px 2px;border-bottom:1px solid #302b26;font-size:14px}
 .hours dt{color:#a8a196}
@@ -311,7 +312,7 @@ body.menu-open .drawer{display:block}
 .naver-hub a:hover .arrow{transform:translateX(3px);color:#c9a578}
 
 /* ── 푸터 ─────────────────────────────────── */
-.foot{background:var(--dark-2);color:#8b8377;padding-block:44px 40px;font-size:12.5px;line-height:1.9}
+.foot{background:var(--dark-2);color:#9a9389;padding-block:44px 40px;font-size:12.5px;line-height:1.9}
 .foot-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:start}
 .foot .brand{font-size:17px;color:#cfc8bb;margin-bottom:12px}
 .foot .info span+span::before{content:"·";margin:0 7px;color:#4a433a}
@@ -654,6 +655,9 @@ window.CLINIC = {
           <li>건물 지하 주차장 이용 · 진료 시 1시간 무료</li>
           <li>엘리베이터 3층 하차 후 우측</li>
         </ul>
+        <a class="btn btn-bronze visit-cta" href="#" data-cfg="booking" data-toast="샘플 페이지입니다. 실제 네이버 예약 링크는 납품 시 연결됩니다.">네이버 예약하기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
 
       <div>
