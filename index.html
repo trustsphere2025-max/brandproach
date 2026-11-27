@@ -57,33 +57,33 @@ p{margin:0}
 .nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .top .btn{min-height:40px;padding:0 16px;font-size:14px;white-space:nowrap}
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{margin-bottom:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.01em;background:var(--lav);border-radius:999px;padding:6px 14px;margin-bottom:16px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hi);box-shadow:0 0 0 1.5px var(--ink);flex:none}
+.hero h1{margin-bottom:16px}
+.hero .lead{font-size:18px;color:var(--ink)}
+.hero .lead b{font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 .def{margin-top:14px;font-size:14px;color:var(--mute);max-width:40em}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
 .tags span{border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:14px;white-space:nowrap}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .cta small{color:var(--mute);font-size:13px}
-.scene{position:relative;background:var(--sand);border-radius:28px;padding:clamp(18px,3vw,32px);min-height:420px;overflow:hidden}
-.scene::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--hi);opacity:.55}
-.q{position:relative;margin-left:auto;max-width:300px;background:var(--dark);color:#fff;border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:15px}
-.ans{position:relative;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 10px 0 -4px color-mix(in srgb,var(--ink) 8%,transparent)}
-.ans .who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.scene{position:relative;background:var(--sand);border-radius:28px;padding:clamp(14px,2.4vw,22px);display:grid;gap:12px;align-content:start;overflow:hidden}
+.scene::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--hi);opacity:.55;z-index:0}
+.q{position:relative;z-index:1;margin-left:auto;max-width:310px;background:var(--dark);color:#fff;border-radius:18px 18px 4px 18px;padding:11px 15px;font-size:14px;box-shadow:0 12px 26px -18px rgba(0,0,0,.7)}
+.shot{position:relative;z-index:1;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:0 26px 44px -32px rgba(0,0,0,.55)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.ans{position:relative;z-index:1;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 10px 0 -4px color-mix(in srgb,var(--ink) 8%,transparent)}
+.ans .who{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:6px}
 .ans .dot{width:22px;height:22px;border-radius:50%;background:conic-gradient(#8b6cf0,#ffe35a,#8b6cf0)}
-.ans p{font-size:15px}
+.ans p{font-size:14px}
 .cite{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .cite span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--bg);white-space:nowrap}
 .cite span b{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--hi);color:#141414;font-size:11px;text-align:center;line-height:16px;margin-right:4px}
-.acct{position:relative;margin:14px 0 48px auto;width:min(270px,90%);background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px;transform:rotate(-2deg)}
-.acct .hd{display:flex;gap:10px;align-items:center}
-.acct .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#cfe8d8,#8fc5a6);flex:none}
-.acct .nm{font-weight:700;font-size:14px}
-.acct .bio{font-size:12px;color:var(--mute)}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
-.grid3 i{aspect-ratio:1;border-radius:6px;background:var(--sand)}
-.grid3 i:nth-child(2){background:#ffe35a}
-.grid3 i:nth-child(4){background:#d9d2f5}
-.hand{position:absolute;left:18px;bottom:16px;font-family:Caveat,cursive;font-size:24px;transform:rotate(-4deg)}
+.shot figcaption{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700}
+.hand{position:relative;z-index:1;text-align:right;font-family:Caveat,cursive;font-size:23px;line-height:1.2;transform:rotate(-3deg);transform-origin:right center;margin-top:2px}
 /* trust */
 .trust{background:var(--dark);color:#f3efe6}
 .trust .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
@@ -174,22 +174,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <div class="view" id="v-intro">
 <section class="band"><div class="wrap hero">
   <div>
-    <h1>전문가의 언어를<br><span class="mark">고객의 가치</span>로 바꿉니다.</h1>
-    <p class="lead">전문직과 지역 서비스 사업자의 고객 질문을 분석해, 이해되고 신뢰받고 선택받는 콘텐츠로 만듭니다.</p>
+    <p class="eyebrow">한의원 · 동물병원 · 세무사 · 요가원 맞춤</p>
+    <h1>전문직 인스타그램,<br><span class="mark">문의가 오는 릴스</span>로<br>바꿉니다.</h1>
+    <p class="lead">원장님·대표님의 전문 지식을 고객이 실제로 찾는 <b>릴스·블로그·AI 검색(AEO)</b> 콘텐츠로, 기획부터 제작·운영까지 원스톱 대행합니다.</p>
     <p class="def">BRANDPROACH(브랜드프로치)는 한의원·동물병원·세무사 등 전문직과 지역 서비스 사업자를 위한 인스타그램·블로그 콘텐츠 마케팅 에이전시입니다. 대표 김민정.</p>
-    <div class="tags"><span>전문직 마케팅</span><span>콘텐츠 전략</span><span>인스타그램·릴스</span><span>AEO·GEO</span></div>
-    <div class="cta"><a class="btn" href="#apply">무료 AEO 계정 진단 신청</a><small>지금 운영 중인 계정 그대로, 3영업일 안에 결과를 보내드려요.</small></div>
+    <div class="tags"><span>한의원·동물병원</span><span>세무사·회계</span><span>릴스·블로그</span><span>AEO·AI 검색</span></div>
+    <div class="cta"><a class="btn" href="#apply">무료 계정 진단 신청</a><a class="btn ghost" href="#services">서비스 살펴보기</a><small>지금 운영 중인 계정 그대로, 3영업일 안에 진단 결과를 보내드려요.</small></div>
   </div>
-  <div class="scene" aria-label="고객 질문에 AI가 원장님 계정 콘텐츠를 근거로 답하는 예시 화면">
+  <div class="scene" aria-label="원장님의 릴스 화면, AI 검색 답변 카드, 상승 그래프 일러스트와 AI 답변 예시">
     <div class="q">송파구 한의원, 추나 치료 몇 번 받아야 해요?</div>
+    <figure class="shot">
+      <img src="hero-visual.jpg" width="1100" height="825" alt="스마트폰 화면 속 원장님 인스타그램 릴스, AI 검색 답변 카드, 상승하는 그래프 일러스트" fetchpriority="high" decoding="async">
+      <figcaption>릴스 1편 → AI 답변 인용 → 문의</figcaption>
+    </figure>
     <div class="ans">
       <div class="who"><i class="dot"></i>AI 답변</div>
       <p>치료 횟수는 증상과 체형에 따라 달라 첫 상담에서 정하는 경우가 많아요. 한 한의원은 첫 방문 때 체형 사진과 생활 습관을 함께 확인한 뒤 계획을 안내한다고 설명하고 있어요.</p>
       <div class="cite"><span><b>1</b>@○○한의원 · 추나 안내 릴스</span><span><b>2</b>○○한의원 블로그 FAQ</span></div>
-    </div>
-    <div class="acct">
-      <div class="hd"><i class="av"></i><div><div class="nm">○○한의원 | 송파 방이</div><div class="bio">추나·통증 · 자주 묻는 질문 고정</div></div></div>
-      <div class="grid3"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
     <div class="hand">인용되는 계정이 선택받는다</div>
   </div>
