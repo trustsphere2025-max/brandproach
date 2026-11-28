@@ -56,20 +56,20 @@
 
   <form id="diag" novalidate aria-describedby="msg">
     <div class="row2">
-      <label for="f-name">이름 <span aria-hidden="true">*</span><input id="f-name" name="name" required autocomplete="name" maxlength="40"></label>
-      <label for="f-biz">상호(병원·가게 이름) <span aria-hidden="true">*</span><input id="f-biz" name="business" required maxlength="60"></label>
+      <label for="f-name"><span>이름 <i class="req" aria-hidden="true">*</i></span><input id="f-name" name="name" required autocomplete="name" maxlength="40"></label>
+      <label for="f-biz"><span>상호(병원·가계 이름) <i class="req" aria-hidden="true">*</i></span><input id="f-biz" name="business" required maxlength="60"></label>
     </div>
     <div class="row2">
-      <label for="f-ind">업종 <span aria-hidden="true">*</span><select id="f-ind" name="industry" required><option value="">선택</option><option>한의원</option><option>동물병원</option><option>세무·회계</option><option>요가·필라테스</option><option>피부·에스테틱</option><option>기타</option></select></label>
-      <label for="f-region">지역<input id="f-region" name="region" placeholder="예: 서울 강남" maxlength="40"></label>
+      <label for="f-ind"><span>업종 <i class="req" aria-hidden="true">*</i></span><select id="f-ind" name="industry" required><option value="">선택</option><option>한의원</option><option>동물병원</option><option>세무·회계</option><option>요가·필라테스</option><option>피부·에스테틱</option><option>기타</option></select></label>
+      <label for="f-region"><span>지역</span><input id="f-region" name="region" placeholder="예: 서울 강남" maxlength="40"></label>
     </div>
     <div class="row2">
-      <label for="f-ig">인스타그램 계정<input id="f-ig" name="instagram" placeholder="@계정" maxlength="60"></label>
-      <label for="f-blog">블로그·홈페이지 주소<input id="f-blog" name="blog" placeholder="blog.naver.com/… 또는 주소" maxlength="200"></label>
+      <label for="f-ig"><span>인스타그램 계정</span><input id="f-ig" name="instagram" placeholder="@계정" maxlength="60"></label>
+      <label for="f-blog"><span>블로그·홈페이지 주소</span><input id="f-blog" name="blog" placeholder="blog.naver.com/… 또는 주소" maxlength="200"></label>
     </div>
-    <label for="f-con">가장 큰 고민<select id="f-con" name="concern"><option value="">선택</option><option>무엇을 올려야 할지 모름</option><option>올려도 반응이 없음</option><option>문의·예약으로 안 이어짐</option><option>시간이 없음</option><option>홈페이지·AI 검색 노출</option></select></label>
-    <label for="f-ask">지금 가장 궁금한 점 (선택)<textarea id="f-ask" name="ask" maxlength="500" placeholder="예: 추나 치료 콘텐츠를 어떻게 풀어야 할지 모르겠어요."></textarea></label>
-    <label for="f-ct">연락처 <span aria-hidden="true">*</span><input id="f-ct" name="contact" required autocomplete="tel" placeholder="휴대폰 또는 이메일" maxlength="80"></label>
+    <label for="f-con"><span>가장 큰 고민</span><select id="f-con" name="concern"><option value="">선택</option><option>무엇을 올려야 할지 모름</option><option>올려도 반응이 없음</option><option>문의·예약으로 안 이어짐</option><option>시간이 없음</option><option>홈페이지·AI 검색 노출</option></select></label>
+    <label for="f-ask"><span>지금 가장 궁금한 점 (선택)</span><textarea id="f-ask" name="ask" maxlength="500" placeholder="예: 추나 치료 콘텐츠를 어떻게 풀어야 할지 모르겠어요."></textarea></label>
+    <label for="f-ct"><span>연락처 <i class="req" aria-hidden="true">*</i></span><input id="f-ct" name="contact" required autocomplete="tel" placeholder="휴대폰 또는 이메일" maxlength="80"></label>
     <label class="chk" for="f-ok"><input type="checkbox" id="f-ok" name="consent" required><span>[필수] <a href="/privacy">개인정보 수집·이용</a>에 동의합니다. 수집 항목: 이름, 상호, 업종, 계정 주소, 연락처, 문의 내용 · 목적: 무료 진단 결과 전달과 상담 · 보유 기간: 1년</span></label>
     <p class="err" id="err" role="alert"></p>
     <button class="btn alt" type="submit">무료 AEO 계정 진단 신청</button>
@@ -169,9 +169,9 @@
 
     copy(text).then(function(ok){
       if(ok){
-        document.getElementById('doneText').innerHTML='아래 버튼을 눌러 대화창에 붙여넣어 주세요. 카카오톡이 열리지 않으면 <b>이메일로 보내기</b>를 눌러 주세요.';
+        document.getElementById('doneText').textContent='아래 버튼을 눌러 대화창에 붙여넣어 주세요. 카카오톡이 열리지 않으면 [이메일로 보내기]를 눌러 주세요.';
       }else{
-        document.getElementById('doneText').innerHTML='자동 복사가 막혀 있어요. 아래 상자 안의 내용을 길게 눌러 복사한 뒤 보내 주세요.';
+        document.getElementById('doneText').textContent='자동 복사가 막혀 있어요. 아래 상자 안의 내용을 길게 눌러 복사한 뒤 보내 주세요.';
       }
       done.classList.add('on');
       msg.textContent='신청 내용이 준비됐습니다. 카카오톡 1:1 또는 이메일로 보내 주시면 3영업일 안에 회신드립니다.';
