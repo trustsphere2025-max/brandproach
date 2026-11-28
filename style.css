@@ -179,7 +179,7 @@ textarea{min-height:88px;resize:vertical;line-height:1.5}
 .flow div{border:1px solid #4a4538;border-radius:16px;padding:16px;font-size:14px;color:#cfc8b8}
 .flow b{display:block;color:#f3efe6;font-size:16px;margin-bottom:4px}
 /* prose (privacy) */
-.prose{max-width:54em}
+.prose{max-width:46em}
 .prose h2{font-size:clamp(19px,2vw,22px);margin-top:clamp(28px,4vw,40px);scroll-margin-top:80px}
 .prose h2:first-of-type{margin-top:8px}
 .prose p,.prose li{font-size:15px;color:var(--mute)}
@@ -192,8 +192,9 @@ textarea{min-height:88px;resize:vertical;line-height:1.5}
 .prose b,.prose strong{color:var(--ink)}
 .toc{background:var(--sand);border-radius:16px;padding:18px 22px;margin-top:24px;border:1px solid var(--line)}
 .toc p{font-weight:700;color:var(--ink);font-size:14px}
-.toc ol{margin:8px 0 0;font-size:14px}
-.toc a{color:var(--mute);text-decoration:none}
+.toc ol{margin:8px 0 0;font-size:14px;list-style:none;padding-left:0}
+.toc li+li{margin-top:4px}
+.toc a{color:var(--ink);text-decoration:none}
 .toc a:hover{text-decoration:underline;color:var(--ink)}
 footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{gap:8px 24px}
