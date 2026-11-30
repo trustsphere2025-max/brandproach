@@ -20,8 +20,8 @@ h2{font-size:clamp(26px,3.4vw,38px);font-weight:900}
 h3{font-size:18px;font-weight:700}
 p{margin:0}
 .mark{background:linear-gradient(transparent 58%,var(--hi) 58%,var(--hi) 92%,transparent 92%);padding:0 .08em}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--dark);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
-.btn:hover{background:#333}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:light-dark(var(--dark),#f3efe6);color:light-dark(#fff,#141414);font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{background:light-dark(#333,#d9d3c6)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #8b6cf0;outline-offset:2px}
 .btn.alt{background:var(--hi);color:#141414}
 .btn.alt:hover{filter:brightness(.95)}
