@@ -164,6 +164,7 @@ textarea{min-height:88px;resize:vertical;line-height:1.5}
 .chk a{color:var(--ink);font-weight:700}
 .note{font-size:13px;color:var(--mute)}.err{color:light-dark(#b3261e,#ff9b8d);font-size:13px;font-weight:500;display:none}
 .err.on{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .done{display:none;background:var(--hi);color:#141414;border-radius:14px;padding:16px;font-size:15px}
 .done.on{display:block}
 .done b{display:block;font-size:16px;margin-bottom:4px}
